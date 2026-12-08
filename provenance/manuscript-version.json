@@ -1,0 +1,10 @@
+{
+  "title": "Projection-Based Corrections for Consistent Specification Tests",
+  "author": "Ivan Korolev",
+  "snapshot_date": "2026-12-08",
+  "source_sha256": {
+    "ikorolev_spec_test_asymptotics.tex": "621b2f0a7815531c907014aa1b3c79aea86e8ec2ba52088ff68e88fc15dbc524",
+    "ikorolev_spec_test_asymptotics_supplement.tex": "9d5ffd445994064e5b2d7f5cbdb200f8d1661b89da6ea2b5b95e395223a2358d"
+  },
+  "paper_commit": "4e514184c20f37d98f16e4b372cb31560519a6fc"
+}

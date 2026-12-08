@@ -1,0 +1,72 @@
+[
+  {
+    "path": "Simulations/2026/figures/conference_bootstrap_paper_20261008/fixed_vs_full_power.pdf",
+    "comparison": "identical 1000-pixel Poppler raster",
+    "identical": true
+  },
+  {
+    "path": "Simulations/2026/figures/conference_bootstrap_paper_20261008/fixed_vs_full_size.pdf",
+    "comparison": "identical 1000-pixel Poppler raster",
+    "identical": true
+  },
+  {
+    "path": "Simulations/2026/figures/decomposition_paper_20261006/hw_paths_constant_n400_J3.png",
+    "comparison": "identical PNG file",
+    "identical": true
+  },
+  {
+    "path": "Simulations/2026/figures/decomposition_paper_20261006/hw_paths_quadratic_n400_J3.png",
+    "comparison": "identical PNG file",
+    "identical": true
+  },
+  {
+    "path": "Simulations/2026/figures/ellison_ellison_paper_20261006/ee_kernel_histograms_n100.pdf",
+    "comparison": "identical 1000-pixel Poppler raster",
+    "identical": true
+  },
+  {
+    "path": "Simulations/2026/figures/ellison_ellison_paper_20261006/ee_kernel_histograms_n400.pdf",
+    "comparison": "identical 1000-pixel Poppler raster",
+    "identical": true
+  },
+  {
+    "path": "Simulations/2026/figures/size_adjusted_power_nls_het_20261006/power_gaps_n100.png",
+    "comparison": "identical PNG file",
+    "identical": true
+  },
+  {
+    "path": "Simulations/2026/figures/size_adjusted_power_nls_het_20261006/power_gaps_n400.png",
+    "comparison": "identical PNG file",
+    "identical": true
+  },
+  {
+    "path": "Simulations/2026/figures/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_base/hw_feas_conv_corr_compact_panel_nls_n100_normal_het.pdf",
+    "comparison": "identical 1000-pixel Poppler raster",
+    "identical": true
+  },
+  {
+    "path": "Simulations/2026/figures/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_base/ker_feas_conv_corr_compact_panel_nls_n100_normal_het.pdf",
+    "comparison": "identical 1000-pixel Poppler raster",
+    "identical": true
+  },
+  {
+    "path": "Simulations/2026/figures/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_base/sl_feas_conv_corr_compact_panel_nls_n100_normal_het.pdf",
+    "comparison": "identical 1000-pixel Poppler raster",
+    "identical": true
+  },
+  {
+    "path": "Simulations/2026/figures/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_base/hw_feas_conv_corr_compact_panel_nls_n400_normal_het.pdf",
+    "comparison": "identical 1000-pixel Poppler raster",
+    "identical": true
+  },
+  {
+    "path": "Simulations/2026/figures/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_base/ker_feas_conv_corr_compact_panel_nls_n400_normal_het.pdf",
+    "comparison": "identical 1000-pixel Poppler raster",
+    "identical": true
+  },
+  {
+    "path": "Simulations/2026/figures/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_base/sl_feas_conv_corr_compact_panel_nls_n400_normal_het.pdf",
+    "comparison": "identical 1000-pixel Poppler raster",
+    "identical": true
+  }
+]

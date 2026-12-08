@@ -1,0 +1,44 @@
+% Generated from saved RDS results by build_decomposition_paper_inputs.R.
+\begin{table}[H]
+\centering\footnotesize\singlespacing
+\caption{Five-Way Decomposition at Additional Polynomial Orders}\label{tbl_supp_decomposition_size}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}cclrrrrr@{}}
+\hline
+$n$ & $J$ & Test & Feasible & Known $F_0$ & Known $\Sigma$ & Oracle & \makecell{Projected\\oracle} \\
+\hline
+\multicolumn{8}{l}{\textbf{Constant mean}} \\
+\hline
+100 & 0 & Hong--White & 3.4 & 3.4 & 6.5 & 6.5 & 6.5 \\
+100 & 0 & Sun--Li & 6.8 & 6.8 & 6.0 & 6.0 & 6.0 \\
+100 & 0 & Kernel & 5.1 & 5.1 & 5.3 & 5.3 & 5.3 \\
+100 & 1 & Hong--White & 3.8 & 3.7 & 5.7 & 5.6 & 5.4 \\
+100 & 1 & Sun--Li & 5.5 & 5.6 & 4.8 & 4.8 & 4.7 \\
+100 & 1 & Kernel & 5.9 & 5.9 & 5.5 & 5.6 & 5.4 \\
+100 & 2 & Hong--White & 3.0 & 3.1 & 5.1 & 5.1 & 5.2 \\
+100 & 2 & Sun--Li & 4.6 & 4.4 & 4.4 & 4.4 & 4.0 \\
+100 & 2 & Kernel & 4.2 & 4.2 & 4.7 & 4.5 & 4.7 \\
+400 & 0 & Hong--White & 5.6 & 5.6 & 5.7 & 5.7 & 5.7 \\
+400 & 0 & Sun--Li & 6.5 & 6.5 & 5.9 & 5.9 & 5.9 \\
+400 & 0 & Kernel & 7.7 & 7.7 & 7.3 & 7.3 & 7.3 \\
+400 & 1 & Hong--White & 6.0 & 6.0 & 7.9 & 7.8 & 7.8 \\
+400 & 1 & Sun--Li & 7.4 & 7.5 & 7.4 & 7.4 & 7.4 \\
+400 & 1 & Kernel & 6.7 & 6.6 & 6.4 & 6.3 & 6.3 \\
+400 & 2 & Hong--White & 5.6 & 5.7 & 6.5 & 6.4 & 6.4 \\
+400 & 2 & Sun--Li & 7.0 & 7.0 & 6.8 & 6.8 & 6.9 \\
+400 & 2 & Kernel & 6.5 & 6.5 & 6.7 & 6.6 & 6.6 \\
+\hline
+\multicolumn{8}{l}{\textbf{Nonconstant mean}} \\
+\hline
+100 & 2 & Hong--White & 2.9 & 3.0 & 5.1 & 4.9 & 4.9 \\
+100 & 2 & Sun--Li & 4.2 & 4.3 & 4.0 & 4.0 & 4.2 \\
+100 & 2 & Kernel & 4.2 & 4.1 & 4.6 & 4.9 & 4.5 \\
+400 & 2 & Hong--White & 5.9 & 5.9 & 6.8 & 6.6 & 6.6 \\
+400 & 2 & Sun--Li & 7.3 & 7.2 & 7.3 & 7.2 & 7.2 \\
+400 & 2 & Kernel & 6.4 & 6.5 & 7.0 & 6.9 & 6.9 \\
+\hline
+\end{tabular*}
+\medskip
+\begin{minipage}{0.98\textwidth}
+\footnotesize\singlespacing \emph{Notes:} Entries are rejection rates in percent at the standard-normal 5\% upper-tail cutoff. Heteroskedastic NLS uses $m_0(x)=1$ or $m_0(x)=\exp(-0.75+2x-x^2)$. All five statistics use the same 1,000 valid samples in each cell, with no exclusions. Known $F_0$ and known $\Sigma$ replace only the indicated input; oracle normalization replaces both. The first four columns retain the fitted-residual quadratic form; the last substitutes the projected true errors while retaining the oracle centering and scaling. Estimated variances use HC1. Smoothing is at the baseline choice. An individual rejection rate near 5\% has Monte Carlo standard error about 0.7 percentage points. No bootstrap is used.
+\end{minipage}
+\end{table}

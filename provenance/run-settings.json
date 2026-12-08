@@ -1,0 +1,999 @@
+{
+  "conference_production_qr_v1_local_20261007": {
+    "args": {
+      "profile": "production",
+      "n_values": [
+        100,
+        400
+      ],
+      "J_values": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "dgp_values": [
+        "h0",
+        "h1"
+      ],
+      "M_sim": 1000,
+      "B": 399,
+      "n_cores": 2,
+      "seed": 42,
+      "delta_het": 0.5,
+      "gamma_val": 0.3,
+      "alpha": 0.05,
+      "multiplier_type": "rademacher",
+      "variance_estimator": "hc1",
+      "true_beta": null,
+      "include_partial": true,
+      "save_draws": false,
+      "resume": true,
+      "nls_solver": "qr_multistart_v1",
+      "output_name": "conference_production_qr_v1_local_20261007",
+      "machine_label": "replication",
+      "batch_size": 8,
+      "summary_every": 1000
+    },
+    "source_md5": {
+      "functions.R": "441c245f95bede324c0e8c1d8d0cd8be",
+      "presets.R": "46128baeb260277ffae08ed316992578",
+      "run_bootstrap_unified.R": "591aaffa394e7b22c651742dc73967a5",
+      "run_bootstrap_decomposition.R": "ebc6d9d5db7a7ed569e2986284abdace",
+      "conference_bootstrap_core.R": "029beb4b85a644741c5a4fda15d57153",
+      "run_conference_bootstrap.R": "e032faf2c86749e61f8d24dc89bf2296",
+      "summarize_conference_bootstrap.R": "5bbe0e2a4c0e217338fc9b3cf58679a0"
+    },
+    "rng_kind": [
+      "Mersenne-Twister",
+      "Inversion",
+      "Rejection"
+    ],
+    "nls_solver_spec": {
+      "version": "qr_multistart_v1",
+      "maxit": 10000,
+      "reltol": 1e-12,
+      "gradient_tolerance": 1e-05,
+      "rank_tolerance": 1e-10,
+      "starts": [
+        "zero",
+        "constant",
+        "log_pilot",
+        "linear_positive",
+        "linear_negative",
+        "bootstrap_original_if_available"
+      ],
+      "linear_tilt_rms": 0.5,
+      "log_pilot_floor_fraction": 0.01,
+      "objective_spread_tolerance": 0.0001
+    },
+    "pvalue_rule": "mean(t_boot >= t_observed); plus-one also saved; type-1 critical values",
+    "completed_at": "2026-10-08 03:08:55"
+  },
+  "conference_quadratic_qr_v1_local_20261007": {
+    "args": {
+      "profile": "production",
+      "n_values": [
+        100,
+        400
+      ],
+      "J_values": [
+        2,
+        3
+      ],
+      "dgp_values": [
+        "h0",
+        "h1"
+      ],
+      "M_sim": 1000,
+      "B": 399,
+      "n_cores": 2,
+      "seed": 42,
+      "delta_het": 0.5,
+      "gamma_val": 0.3,
+      "alpha": 0.05,
+      "multiplier_type": "rademacher",
+      "variance_estimator": "hc1",
+      "true_beta": [
+        -0.75,
+        2,
+        -1
+      ],
+      "include_partial": true,
+      "save_draws": false,
+      "resume": true,
+      "nls_solver": "qr_multistart_v1",
+      "output_name": "conference_quadratic_qr_v1_local_20261007",
+      "machine_label": "replication",
+      "batch_size": 8,
+      "summary_every": 1000
+    },
+    "source_md5": {
+      "functions.R": "441c245f95bede324c0e8c1d8d0cd8be",
+      "presets.R": "46128baeb260277ffae08ed316992578",
+      "run_bootstrap_unified.R": "591aaffa394e7b22c651742dc73967a5",
+      "run_bootstrap_decomposition.R": "ebc6d9d5db7a7ed569e2986284abdace",
+      "conference_bootstrap_core.R": "029beb4b85a644741c5a4fda15d57153",
+      "run_conference_bootstrap.R": "e032faf2c86749e61f8d24dc89bf2296",
+      "summarize_conference_bootstrap.R": "5bbe0e2a4c0e217338fc9b3cf58679a0"
+    },
+    "rng_kind": [
+      "Mersenne-Twister",
+      "Inversion",
+      "Rejection"
+    ],
+    "nls_solver_spec": {
+      "version": "qr_multistart_v1",
+      "maxit": 10000,
+      "reltol": 1e-12,
+      "gradient_tolerance": 1e-05,
+      "rank_tolerance": 1e-10,
+      "starts": [
+        "zero",
+        "constant",
+        "log_pilot",
+        "linear_positive",
+        "linear_negative",
+        "bootstrap_original_if_available"
+      ],
+      "linear_tilt_rms": 0.5,
+      "log_pilot_floor_fraction": 0.01,
+      "objective_spread_tolerance": 0.0001
+    },
+    "pvalue_rule": "mean(t_boot >= t_observed); plus-one also saved; type-1 critical values",
+    "completed_at": "2026-10-08 05:30:33"
+  },
+  "conference_timing_qr_v1_local_20261007": {
+    "args": {
+      "profile": "timing",
+      "n_values": [
+        100,
+        400,
+        800,
+        1600
+      ],
+      "J_values": [
+        0,
+        3
+      ],
+      "dgp_values": "h0",
+      "M_sim": 10,
+      "B": 399,
+      "n_cores": 1,
+      "seed": 42,
+      "delta_het": 0.5,
+      "gamma_val": 0.3,
+      "alpha": 0.05,
+      "multiplier_type": "rademacher",
+      "variance_estimator": "hc1",
+      "true_beta": null,
+      "include_partial": true,
+      "save_draws": false,
+      "resume": true,
+      "nls_solver": "qr_multistart_v1",
+      "output_name": "conference_timing_qr_v1_local_20261007",
+      "machine_label": "replication",
+      "batch_size": 1,
+      "summary_every": 100
+    },
+    "source_md5": {
+      "functions.R": "441c245f95bede324c0e8c1d8d0cd8be",
+      "presets.R": "46128baeb260277ffae08ed316992578",
+      "run_bootstrap_unified.R": "591aaffa394e7b22c651742dc73967a5",
+      "run_bootstrap_decomposition.R": "ebc6d9d5db7a7ed569e2986284abdace",
+      "conference_bootstrap_core.R": "029beb4b85a644741c5a4fda15d57153",
+      "run_conference_bootstrap.R": "e032faf2c86749e61f8d24dc89bf2296",
+      "summarize_conference_bootstrap.R": "5bbe0e2a4c0e217338fc9b3cf58679a0"
+    },
+    "rng_kind": [
+      "Mersenne-Twister",
+      "Inversion",
+      "Rejection"
+    ],
+    "nls_solver_spec": {
+      "version": "qr_multistart_v1",
+      "maxit": 10000,
+      "reltol": 1e-12,
+      "gradient_tolerance": 1e-05,
+      "rank_tolerance": 1e-10,
+      "starts": [
+        "zero",
+        "constant",
+        "log_pilot",
+        "linear_positive",
+        "linear_negative",
+        "bootstrap_original_if_available"
+      ],
+      "linear_tilt_rms": 0.5,
+      "log_pilot_floor_fraction": 0.01,
+      "objective_spread_tolerance": 0.0001
+    },
+    "pvalue_rule": "mean(t_boot >= t_observed); plus-one also saved; type-1 critical values",
+    "completed_at": "2026-10-08 05:44:10"
+  },
+  "conference_timing_quadratic_qr_v1_local_20261007": {
+    "args": {
+      "profile": "timing",
+      "n_values": [
+        100,
+        400
+      ],
+      "J_values": [
+        2,
+        3
+      ],
+      "dgp_values": [
+        "h0",
+        "h1"
+      ],
+      "M_sim": 5,
+      "B": 399,
+      "n_cores": 1,
+      "seed": 42,
+      "delta_het": 0.5,
+      "gamma_val": 0.3,
+      "alpha": 0.05,
+      "multiplier_type": "rademacher",
+      "variance_estimator": "hc1",
+      "true_beta": [
+        -0.75,
+        2,
+        -1
+      ],
+      "include_partial": true,
+      "save_draws": false,
+      "resume": true,
+      "nls_solver": "qr_multistart_v1",
+      "output_name": "conference_timing_quadratic_qr_v1_local_20261007",
+      "machine_label": "replication",
+      "batch_size": 1,
+      "summary_every": 100
+    },
+    "source_md5": {
+      "functions.R": "441c245f95bede324c0e8c1d8d0cd8be",
+      "presets.R": "46128baeb260277ffae08ed316992578",
+      "run_bootstrap_unified.R": "591aaffa394e7b22c651742dc73967a5",
+      "run_bootstrap_decomposition.R": "ebc6d9d5db7a7ed569e2986284abdace",
+      "conference_bootstrap_core.R": "029beb4b85a644741c5a4fda15d57153",
+      "run_conference_bootstrap.R": "e032faf2c86749e61f8d24dc89bf2296",
+      "summarize_conference_bootstrap.R": "5bbe0e2a4c0e217338fc9b3cf58679a0"
+    },
+    "rng_kind": [
+      "Mersenne-Twister",
+      "Inversion",
+      "Rejection"
+    ],
+    "nls_solver_spec": {
+      "version": "qr_multistart_v1",
+      "maxit": 10000,
+      "reltol": 1e-12,
+      "gradient_tolerance": 1e-05,
+      "rank_tolerance": 1e-10,
+      "starts": [
+        "zero",
+        "constant",
+        "log_pilot",
+        "linear_positive",
+        "linear_negative",
+        "bootstrap_original_if_available"
+      ],
+      "linear_tilt_rms": 0.5,
+      "log_pilot_floor_fraction": 0.01,
+      "objective_spread_tolerance": 0.0001
+    },
+    "pvalue_rule": "mean(t_boot >= t_observed); plus-one also saved; type-1 critical values",
+    "completed_at": "2026-10-08 05:45:28"
+  },
+  "baseline_fast_qr_v1_local_20261007": {
+    "args": {
+      "n_values": [
+        100,
+        400
+      ],
+      "designs": [
+        "constant",
+        "quadratic"
+      ],
+      "M_sim": 1000,
+      "B": 399,
+      "n_cores": 4,
+      "batch_size": 40,
+      "seed": 42,
+      "alpha": 0.05,
+      "delta_het": 0.5,
+      "gamma_val": 0.3,
+      "variance_estimator": "hc1",
+      "multiplier_type": "rademacher",
+      "nls_solver": "qr_multistart_v1",
+      "output_name": "baseline_fast_qr_v1_local_20261007",
+      "resume": true
+    },
+    "scientific_args": {
+      "n_values": [
+        100,
+        400
+      ],
+      "designs": [
+        "constant",
+        "quadratic"
+      ],
+      "M_sim": 1000,
+      "B": 399,
+      "seed": 42,
+      "alpha": 0.05,
+      "delta_het": 0.5,
+      "gamma_val": 0.3,
+      "variance_estimator": "hc1",
+      "multiplier_type": "rademacher",
+      "nls_solver": "qr_multistart_v1"
+    },
+    "source_md5": {
+      "functions.R": "441c245f95bede324c0e8c1d8d0cd8be",
+      "presets.R": "46128baeb260277ffae08ed316992578",
+      "run_bootstrap_unified.R": "591aaffa394e7b22c651742dc73967a5",
+      "run_bootstrap_decomposition.R": "ebc6d9d5db7a7ed569e2986284abdace",
+      "conference_bootstrap_core.R": "029beb4b85a644741c5a4fda15d57153",
+      "run_conference_bootstrap.R": "e032faf2c86749e61f8d24dc89bf2296",
+      "summarize_conference_bootstrap.R": "5bbe0e2a4c0e217338fc9b3cf58679a0",
+      "run_baseline_fast.R": "a0d5fe1434c4889d5224117f5f9d25d8"
+    },
+    "nls_solver_spec": {
+      "version": "qr_multistart_v1",
+      "maxit": 10000,
+      "reltol": 1e-12,
+      "gradient_tolerance": 1e-05,
+      "rank_tolerance": 1e-10,
+      "starts": [
+        "zero",
+        "constant",
+        "log_pilot",
+        "linear_positive",
+        "linear_negative",
+        "bootstrap_original_if_available"
+      ],
+      "linear_tilt_rms": 0.5,
+      "log_pilot_floor_fraction": 0.01,
+      "objective_spread_tolerance": 0.0001
+    },
+    "RNG_kind": [
+      "Mersenne-Twister",
+      "Inversion",
+      "Rejection"
+    ],
+    "pvalue_rule": "mean(bootstrap >= observed) <= alpha; plus-one also saved",
+    "completed_at": "2026-10-08 08:00:07",
+    "last_session_wall_sec": 1252.866,
+    "recorded_R_version": "R version 4.6.1 (2026-06-24)"
+  },
+  "hc_sensitivity_main_20261008": {
+    "args": {
+      "n_values": [
+        100,
+        400
+      ],
+      "designs": [
+        "constant",
+        "quadratic"
+      ],
+      "hc_types": [
+        "hc0",
+        "hc1",
+        "hc2",
+        "hc3"
+      ],
+      "M_sim": 1000,
+      "B": 399,
+      "n_cores": 4,
+      "batch_size": 40,
+      "seed": 42,
+      "alpha": 0.05,
+      "delta_het": 0.5,
+      "gamma_val": 0.3,
+      "multiplier_type": "rademacher",
+      "nls_solver": "qr_multistart_v1",
+      "output_name": "hc_sensitivity_main_20261008",
+      "resume": true
+    },
+    "scientific_args": {
+      "n_values": [
+        100,
+        400
+      ],
+      "designs": [
+        "constant",
+        "quadratic"
+      ],
+      "hc_types": [
+        "hc0",
+        "hc1",
+        "hc2",
+        "hc3"
+      ],
+      "M_sim": 1000,
+      "B": 399,
+      "seed": 42,
+      "alpha": 0.05,
+      "delta_het": 0.5,
+      "gamma_val": 0.3,
+      "multiplier_type": "rademacher",
+      "nls_solver": "qr_multistart_v1"
+    },
+    "source_md5": {
+      "functions.R": "900e5cc5458433def620a25ce5bc04e3",
+      "presets.R": "46128baeb260277ffae08ed316992578",
+      "run_bootstrap_unified.R": "7f863ed089b7a5027f57b9b821235234",
+      "run_bootstrap_decomposition.R": "195b038a999d1be6ee49e67dd3072d54",
+      "conference_bootstrap_core.R": "029beb4b85a644741c5a4fda15d57153",
+      "run_conference_bootstrap.R": "e032faf2c86749e61f8d24dc89bf2296",
+      "summarize_conference_bootstrap.R": "5bbe0e2a4c0e217338fc9b3cf58679a0",
+      "run_hc_sensitivity.R": "4690679824ad7011de053ff45d8e8c7a"
+    },
+    "nls_solver_spec": {
+      "version": "qr_multistart_v1",
+      "maxit": 10000,
+      "reltol": 1e-12,
+      "gradient_tolerance": 1e-05,
+      "rank_tolerance": 1e-10,
+      "starts": [
+        "zero",
+        "constant",
+        "log_pilot",
+        "linear_positive",
+        "linear_negative",
+        "bootstrap_original_if_available"
+      ],
+      "linear_tilt_rms": 0.5,
+      "log_pilot_floor_fraction": 0.01,
+      "objective_spread_tolerance": 0.0001
+    },
+    "RNG_kind": [
+      "Mersenne-Twister",
+      "Inversion",
+      "Rejection"
+    ],
+    "pvalue_rule": "mean(bootstrap >= observed) <= alpha; plus-one also saved",
+    "completed_at": "2026-10-08 09:04:57",
+    "last_session_wall_sec": 1492.716,
+    "recorded_R_version": "R version 4.6.1 (2026-06-24)"
+  },
+  "nonnested_series_larger_k_20261013": {
+    "scientific": {
+      "n_values": [
+        100,
+        400,
+        800,
+        1600
+      ],
+      "k_exponents": [
+        0.333333333333333,
+        0.4
+      ],
+      "q_exponents": [
+        0.25,
+        0.5
+      ],
+      "M": 1000,
+      "B": 399,
+      "alpha": 0.05,
+      "seed": 20261013
+    },
+    "source_md5": {
+      "run_growing_series.R": "58a42ec51db91ddfbd77be2d571f149b",
+      "run_nonnested_series.R": "8e82733ae57a5c87349acf7684260af7"
+    },
+    "RNG_kind": [
+      "Mersenne-Twister",
+      "Inversion",
+      "Rejection"
+    ],
+    "completed_at": "2026-10-13 13:54:12",
+    "last_session_sec": 147.75,
+    "recorded_R_version": "R version 4.6.1 (2026-06-24)"
+  },
+  "controlled_overlap_larger_k_20261013": {
+    "scientific": {
+      "n_values": [
+        100,
+        400,
+        800,
+        1600
+      ],
+      "k_exponents": [
+        0.333333333333333,
+        0.4
+      ],
+      "q_exponents": [
+        0.25,
+        0.5
+      ],
+      "M": 1000,
+      "B": 399,
+      "alpha": 0.05,
+      "seed": 20261013,
+      "rho_values": [
+        1,
+        0.5,
+        0
+      ]
+    },
+    "source_md5": {
+      "run_growing_series.R": "58a42ec51db91ddfbd77be2d571f149b",
+      "run_nonnested_series.R": "8e82733ae57a5c87349acf7684260af7",
+      "run_controlled_overlap.R": "c653b85076701790b3abd6367f973478"
+    },
+    "RNG_kind": [
+      "Mersenne-Twister",
+      "Inversion",
+      "Rejection"
+    ],
+    "completed_at": "2026-10-13 13:59:56",
+    "last_session_sec": 265.055,
+    "recorded_R_version": "R version 4.6.1 (2026-06-24)"
+  },
+  "additive_dimension_larger_k_20261013": {
+    "scientific": {
+      "n_values": [
+        100,
+        400,
+        800,
+        1600
+      ],
+      "k_exponents": [
+        0.333333333333333,
+        0.4
+      ],
+      "q_exponents": [
+        0.25,
+        0.5
+      ],
+      "M": 1000,
+      "B": 399,
+      "alpha": 0.05,
+      "seed": 20261013,
+      "M_reference": 2000,
+      "deltas": [
+        0.1,
+        0.2
+      ]
+    },
+    "source_md5": {
+      "run_growing_series.R": "58a42ec51db91ddfbd77be2d571f149b",
+      "run_nonnested_series.R": "8e82733ae57a5c87349acf7684260af7",
+      "run_additive_dimension.R": "ffc263040f583ba6d0de7a1c3507485b"
+    },
+    "RNG_kind": [
+      "Mersenne-Twister",
+      "Inversion",
+      "Rejection"
+    ],
+    "completed_at": "2026-10-13 14:08:26",
+    "last_session_sec": 1002.541,
+    "recorded_R_version": "R version 4.6.1 (2026-06-24)"
+  },
+  "ee_kernel_univariate_20261013": {
+    "scientific": {
+      "n_values": [
+        100,
+        400,
+        800,
+        1600
+      ],
+      "k_exponents": [
+        0.333333333333333,
+        0.4
+      ],
+      "q_exponents": [
+        0.25,
+        0.5
+      ],
+      "M": 1000,
+      "B": 399,
+      "alpha": 0.05,
+      "seed": 20261013,
+      "M_reference": 2000,
+      "deltas": [
+        0.1,
+        0.2
+      ],
+      "h_exponents": [
+        0.2,
+        0.166666666666667,
+        0.142857142857143
+      ],
+      "h_constant": 0.1,
+      "rho_values": [
+        1,
+        0.5,
+        0
+      ],
+      "mode": "univariate"
+    },
+    "source_md5": {
+      "run_growing_series.R": "58a42ec51db91ddfbd77be2d571f149b",
+      "run_nonnested_series.R": "8e82733ae57a5c87349acf7684260af7",
+      "run_controlled_overlap.R": "c653b85076701790b3abd6367f973478",
+      "run_additive_dimension.R": "ffc263040f583ba6d0de7a1c3507485b",
+      "run_ee_growing_kernel.R": "6935a1935924555e2d358d148acafd1b"
+    },
+    "completed_at": "2026-10-13 14:57:58",
+    "last_session_sec": 661.473,
+    "recorded_R_version": "R version 4.6.1 (2026-06-24)"
+  },
+  "ee_series_additive_20261013": {
+    "scientific": {
+      "n_values": [
+        100,
+        400,
+        800,
+        1600
+      ],
+      "k_exponents": [
+        0.333333333333333,
+        0.4
+      ],
+      "q_exponents": [
+        0.25,
+        0.5
+      ],
+      "M": 1000,
+      "B": 399,
+      "alpha": 0.05,
+      "seed": 20261013,
+      "M_reference": 2000,
+      "deltas": [
+        0.1,
+        0.2
+      ],
+      "h_exponents": [
+        0.2,
+        0.166666666666667,
+        0.142857142857143
+      ],
+      "h_constant": 0.1,
+      "rho_values": [
+        1,
+        0.5,
+        0
+      ],
+      "mode": "additive"
+    },
+    "source_md5": {
+      "run_growing_series.R": "58a42ec51db91ddfbd77be2d571f149b",
+      "run_nonnested_series.R": "8e82733ae57a5c87349acf7684260af7",
+      "run_controlled_overlap.R": "c653b85076701790b3abd6367f973478",
+      "run_additive_dimension.R": "ffc263040f583ba6d0de7a1c3507485b",
+      "run_ee_growing_kernel.R": "6935a1935924555e2d358d148acafd1b"
+    },
+    "completed_at": "2026-10-13 15:00:08",
+    "last_session_sec": 791.177,
+    "recorded_R_version": "R version 4.6.1 (2026-06-24)"
+  },
+  "matched_kernel_20261014": {
+    "scientific": {
+      "n_values": [
+        100,
+        400,
+        800,
+        1600
+      ],
+      "k_exponents": [
+        0.333333333333333,
+        0.4
+      ],
+      "q_exponents": [
+        0.25,
+        0.5
+      ],
+      "M": 1000,
+      "B": 399,
+      "alpha": 0.05,
+      "seed": 20261013,
+      "M_reference": 2000,
+      "deltas": [
+        0.1,
+        0.2
+      ],
+      "h_exponents": [
+        0.2,
+        0.166666666666667,
+        0.142857142857143
+      ],
+      "h_constant": 0.1,
+      "rho_values": [
+        1,
+        0.5,
+        0
+      ],
+      "mode": "univariate",
+      "pilot_train": 32,
+      "pilot_validation": 64,
+      "pilot_seed": 14261014,
+      "validation_seed": 15261014,
+      "pilot_grid": 16
+    },
+    "source_md5": {
+      "run_matched_kernel.R": "0762a72e45c03f4e3722342352894f91",
+      "run_ee_growing_kernel.R": "6935a1935924555e2d358d148acafd1b",
+      "run_additive_dimension.R": "ffc263040f583ba6d0de7a1c3507485b",
+      "run_controlled_overlap.R": "c653b85076701790b3abd6367f973478",
+      "run_nonnested_series.R": "8e82733ae57a5c87349acf7684260af7",
+      "run_growing_series.R": "58a42ec51db91ddfbd77be2d571f149b"
+    },
+    "completed_at": "2026-10-14 11:32:45",
+    "last_session_sec": 591.908,
+    "recorded_R_version": "R version 4.6.1 (2026-06-24)"
+  },
+  "kernel_calibrated_n400_20261129": {
+    "settings": {
+      "anchor": [
+        {
+          "n": 400,
+          "k_exponent": 0.4,
+          "k": 66,
+          "bandwidth": 0.00738773490559421,
+          "h_times_k": 0.487590503769218,
+          "baseline_bandwidth": 0.0301708816827258,
+          "status": "matched",
+          "train_M": 32,
+          "train_mean_deff": 66.0000376046434,
+          "train_mcse": 1.18768391001488,
+          "train_relative_gap": 5.69767324432036e-07
+        }
+      ],
+      "h_constant": 0.0244863076368896,
+      "h_exponent": 0.2,
+      "dimensions": [
+        {
+          "n": 100,
+          "k_exponent": 0.4,
+          "q_exponent": 0.5,
+          "k": 29,
+          "q": 5,
+          "r": 24,
+          "bandwidth": 0.0097481746506246,
+          "status": "calibrated_at_n400"
+        },
+        {
+          "n": 400,
+          "k_exponent": 0.4,
+          "q_exponent": 0.5,
+          "k": 66,
+          "q": 8,
+          "r": 58,
+          "bandwidth": 0.00738773490559421,
+          "status": "calibrated_at_n400"
+        },
+        {
+          "n": 800,
+          "k_exponent": 0.4,
+          "q_exponent": 0.5,
+          "k": 97,
+          "q": 10,
+          "r": 87,
+          "bandwidth": 0.00643139678354748,
+          "status": "calibrated_at_n400"
+        },
+        {
+          "n": 1600,
+          "k_exponent": 0.4,
+          "q_exponent": 0.5,
+          "k": 141,
+          "q": 12,
+          "r": 129,
+          "bandwidth": 0.00559885609269814,
+          "status": "calibrated_at_n400"
+        }
+      ],
+      "design": "polynomial",
+      "M": 1000,
+      "B": 399,
+      "seed": 20261013,
+      "alpha": 0.05,
+      "rng": [
+        "Mersenne-Twister",
+        "Inversion",
+        "Rejection"
+      ],
+      "source_md5": [
+        "5f3a205ec423367a1c0e782fd97da708",
+        "0762a72e45c03f4e3722342352894f91",
+        "6935a1935924555e2d358d148acafd1b",
+        "ffc263040f583ba6d0de7a1c3507485b",
+        "c653b85076701790b3abd6367f973478",
+        "8e82733ae57a5c87349acf7684260af7",
+        "58a42ec51db91ddfbd77be2d571f149b"
+      ],
+      "pilot_md5": "453bd211515ec9ae223bcd7133536027"
+    },
+    "completed_at": "2026-11-29 20:25:23",
+    "recorded_R_version": "R version 4.6.1 (2026-06-24)"
+  },
+  "growing_het_univariate_20261013": {
+    "scientific": {
+      "n_values": [
+        100,
+        400,
+        1600
+      ],
+      "strengths": [
+        0.5,
+        1.5
+      ],
+      "M": 1000,
+      "B": 399,
+      "alpha": 0.05,
+      "seed": 20261014,
+      "deltas": [
+        0.1,
+        0.2
+      ],
+      "mode": "univariate"
+    },
+    "source_md5": {
+      "run_growing_series.R": "58a42ec51db91ddfbd77be2d571f149b",
+      "run_nonnested_series.R": "8e82733ae57a5c87349acf7684260af7",
+      "run_controlled_overlap.R": "c653b85076701790b3abd6367f973478",
+      "run_additive_dimension.R": "ffc263040f583ba6d0de7a1c3507485b",
+      "run_growing_heteroskedastic.R": "3547319228648b86d320ae15301becdc"
+    },
+    "completed_at": "2026-10-13 22:46:21",
+    "last_session_sec": 1236.422,
+    "recorded_R_version": "R version 4.6.1 (2026-06-24)"
+  },
+  "growing_het_additive_capped_20261128": {
+    "scientific": {
+      "n_values": [
+        100,
+        400,
+        1600
+      ],
+      "strengths": [
+        0.5,
+        1.5
+      ],
+      "M": 1000,
+      "B": 399,
+      "alpha": 0.05,
+      "seed": 20261014,
+      "deltas": [
+        0.1,
+        0.2
+      ],
+      "mode": "additive"
+    },
+    "source_md5": {
+      "run_growing_series.R": "58a42ec51db91ddfbd77be2d571f149b",
+      "run_nonnested_series.R": "8e82733ae57a5c87349acf7684260af7",
+      "run_controlled_overlap.R": "c653b85076701790b3abd6367f973478",
+      "run_additive_dimension.R": "ffc263040f583ba6d0de7a1c3507485b",
+      "run_growing_heteroskedastic.R": "084227bfc7927d5bb6352a58b153aa0c"
+    },
+    "completed_at": "2026-11-28 23:29:33",
+    "last_session_sec": 557.666,
+    "recorded_R_version": "R version 4.6.1 (2026-06-24)"
+  },
+  "growing_het_kernel_calibrated_20261201": {
+    "settings": {
+      "samples": "growing_het_univariate_20261013",
+      "bandwidths": "kernel_calibrated_n400_20261129",
+      "dimensions": [
+        {
+          "n": 100,
+          "k_exponent": 0.4,
+          "q_exponent": 0.5,
+          "k": 29,
+          "q": 5,
+          "r": 24,
+          "bandwidth": 0.0097481746506246,
+          "status": "calibrated_at_n400"
+        },
+        {
+          "n": 400,
+          "k_exponent": 0.4,
+          "q_exponent": 0.5,
+          "k": 66,
+          "q": 8,
+          "r": 58,
+          "bandwidth": 0.00738773490559421,
+          "status": "calibrated_at_n400"
+        },
+        {
+          "n": 1600,
+          "k_exponent": 0.4,
+          "q_exponent": 0.5,
+          "k": 141,
+          "q": 12,
+          "r": 129,
+          "bandwidth": 0.00559885609269814,
+          "status": "calibrated_at_n400"
+        }
+      ],
+      "C": 0.0244863076368896,
+      "design": {
+        "n_values": [
+          100,
+          400,
+          1600
+        ],
+        "strengths": [
+          0.5,
+          1.5
+        ],
+        "M": 1000,
+        "B": 399,
+        "alpha": 0.05,
+        "seed": 20261014,
+        "deltas": [
+          0.1,
+          0.2
+        ],
+        "mode": "univariate"
+      },
+      "hc": "hc1",
+      "RNG": [
+        "Mersenne-Twister",
+        "Inversion",
+        "Rejection"
+      ],
+      "source_md5": [
+        "56cdd863d1126942eea8b13c9fdb829d",
+        "58a42ec51db91ddfbd77be2d571f149b",
+        "8e82733ae57a5c87349acf7684260af7",
+        "c653b85076701790b3abd6367f973478",
+        "ffc263040f583ba6d0de7a1c3507485b",
+        "084227bfc7927d5bb6352a58b153aa0c"
+      ]
+    },
+    "completed_at": "2026-12-01 18:50:59",
+    "recorded_R_version": "R version 4.6.1 (2026-06-24)"
+  },
+  "ellison_ellison_main_20260930": {
+    "args": {
+      "n_values": [
+        100,
+        400
+      ],
+      "J_values": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "M_sim": 1000,
+      "n_cores": 4,
+      "seed": 42,
+      "alpha": 0.05,
+      "output_name": "ellison_ellison_main_20260930",
+      "make_plots": true,
+      "overwrite": false
+    },
+    "R_version": "R version 4.6.0 (2026-04-24)",
+    "RNG_kind": [
+      "Mersenne-Twister",
+      "Inversion",
+      "Rejection"
+    ]
+  },
+  "ellison_ellison_J5_20260930": {
+    "args": {
+      "n_values": [
+        100,
+        400
+      ],
+      "J_values": 5,
+      "M_sim": 1000,
+      "n_cores": 4,
+      "seed": 42,
+      "alpha": 0.05,
+      "output_name": "ellison_ellison_J5_20260930",
+      "make_plots": false,
+      "overwrite": false
+    },
+    "R_version": "R version 4.6.0 (2026-04-24)",
+    "RNG_kind": [
+      "Mersenne-Twister",
+      "Inversion",
+      "Rejection"
+    ]
+  }
+}

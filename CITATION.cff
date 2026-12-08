@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when using this code."
+title: "Projection-Based Corrections for Consistent Specification Tests: Simulation Code"
+type: software
+authors:
+  - family-names: Korolev
+    given-names: Ivan
+version: "2026.12.08"
+date-released: 2026-12-08
+license: MIT
+repository-code: "https://github.com/ikorolev89/asymptotic-refinements-spec-tests-simulations"
+preferred-citation:
+  type: unpublished
+  title: "Projection-Based Corrections for Consistent Specification Tests"
+  authors:
+    - family-names: Korolev
+      given-names: Ivan
+  year: 2026

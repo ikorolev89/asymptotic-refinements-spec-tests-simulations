@@ -1,0 +1,512 @@
+[
+  {
+    "path": "Simulations/2026/results/decomposition_main_nls_het_20260929_n100_het_dh0p5_tun_base/sim_nls_n100_J0_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/decomposition_main_nls_het_20260929_n100_het_dh0p5_tun_base/sim_nls_n100_J0_normal_het.rds",
+    "sha256": "712c70ca0951f58b44e7a72e69790e1b52c22d69f37824117977ed79ee7b44bf",
+    "bytes": 339846,
+    "original_sha256": "80a96b2b947107fa9e8208163a100108ac4e3309506dfc7838c673efadf50b58",
+    "metadata_edit": "params$base_dir changed to project-relative Simulations/2026; all numerical objects unchanged"
+  },
+  {
+    "path": "Simulations/2026/results/decomposition_main_nls_het_20260929_n100_het_dh0p5_tun_base/sim_nls_n100_J1_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/decomposition_main_nls_het_20260929_n100_het_dh0p5_tun_base/sim_nls_n100_J1_normal_het.rds",
+    "sha256": "f9de953ff3a1df8e9a0dac774e485e1a9573b5efe787910ccfbbfe61a9990460",
+    "bytes": 459661,
+    "original_sha256": "9ee4cc8bef54bcdc783f17674e4e102add42a39daf2089d6fcf8a17ab81d92ec",
+    "metadata_edit": "params$base_dir changed to project-relative Simulations/2026; all numerical objects unchanged"
+  },
+  {
+    "path": "Simulations/2026/results/decomposition_main_nls_het_20260929_n100_het_dh0p5_tun_base/sim_nls_n100_J2_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/decomposition_main_nls_het_20260929_n100_het_dh0p5_tun_base/sim_nls_n100_J2_normal_het.rds",
+    "sha256": "3808e6156916f6c830e4db911a7044d0ac1c941f1c56a7ed0a6ea09b678bdcd1",
+    "bytes": 459440,
+    "original_sha256": "3b53a04e34be816ba0fe30bf0f77b1357544cd3767e70f98b0e6e033c5b63e06",
+    "metadata_edit": "params$base_dir changed to project-relative Simulations/2026; all numerical objects unchanged"
+  },
+  {
+    "path": "Simulations/2026/results/decomposition_main_nls_het_20260929_n100_het_dh0p5_tun_base/sim_nls_n100_J3_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/decomposition_main_nls_het_20260929_n100_het_dh0p5_tun_base/sim_nls_n100_J3_normal_het.rds",
+    "sha256": "5e76f2baf006ddc1e1e2ccef6d279db05dffeab3c4865280f7e76bcfcfaaa13b",
+    "bytes": 460034,
+    "original_sha256": "c4424ab8ad341fd407bbcb7c5183c7e555b2839004e1b54e29d3d20e211e1fc6",
+    "metadata_edit": "params$base_dir changed to project-relative Simulations/2026; all numerical objects unchanged"
+  },
+  {
+    "path": "Simulations/2026/results/decomposition_main_nls_het_20260929_n400_het_dh0p5_tun_base/sim_nls_n400_J0_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/decomposition_main_nls_het_20260929_n400_het_dh0p5_tun_base/sim_nls_n400_J0_normal_het.rds",
+    "sha256": "fa1b4aa2de8bc5996f3e7d5637c95618144349c7b9b764a255249b39805ff40b",
+    "bytes": 351930,
+    "original_sha256": "9d8d6a55ae7b6ff37e3896eb676a308464434015b0d7015f3349625e8f446111",
+    "metadata_edit": "params$base_dir changed to project-relative Simulations/2026; all numerical objects unchanged"
+  },
+  {
+    "path": "Simulations/2026/results/decomposition_main_nls_het_20260929_n400_het_dh0p5_tun_base/sim_nls_n400_J1_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/decomposition_main_nls_het_20260929_n400_het_dh0p5_tun_base/sim_nls_n400_J1_normal_het.rds",
+    "sha256": "c46cf2de3ff50fdc64f0b6b04a62dd63943d2096d9945e78d7c337b95e6d12a8",
+    "bytes": 459069,
+    "original_sha256": "ccd13ed3bbd9ec18c3c046f1b7c64210ac700e00d900e8580d27316bb798dc7c",
+    "metadata_edit": "params$base_dir changed to project-relative Simulations/2026; all numerical objects unchanged"
+  },
+  {
+    "path": "Simulations/2026/results/decomposition_main_nls_het_20260929_n400_het_dh0p5_tun_base/sim_nls_n400_J2_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/decomposition_main_nls_het_20260929_n400_het_dh0p5_tun_base/sim_nls_n400_J2_normal_het.rds",
+    "sha256": "38dc6aaa1181d9c237b0457d165b2f4c30278d54c17412e1911d871453bbdd76",
+    "bytes": 458336,
+    "original_sha256": "b4a57a5323d982f309b4225f3bae5c16b9bb47cea47fa4d4736f5f234c377c35",
+    "metadata_edit": "params$base_dir changed to project-relative Simulations/2026; all numerical objects unchanged"
+  },
+  {
+    "path": "Simulations/2026/results/decomposition_main_nls_het_20260929_n400_het_dh0p5_tun_base/sim_nls_n400_J3_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/decomposition_main_nls_het_20260929_n400_het_dh0p5_tun_base/sim_nls_n400_J3_normal_het.rds",
+    "sha256": "c5f2226cab0796499598a386fef40119bc005787b9cd1ef9d18877a2d71a8ebe",
+    "bytes": 459000,
+    "original_sha256": "74c0f4e00f330dd9ce8f5d1cbded120e555f6e36906a710a61ea0b7bc10e18ee",
+    "metadata_edit": "params$base_dir changed to project-relative Simulations/2026; all numerical objects unchanged"
+  },
+  {
+    "path": "Simulations/2026/results/decomposition_quadratic_round_20260930_n100_het_dh0p5_tun_base/sim_nls_n100_J2_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/decomposition_quadratic_round_20260930_n100_het_dh0p5_tun_base/sim_nls_n100_J2_normal_het.rds",
+    "sha256": "bd5d8fad8ae26a3c78cc31ffb44d8872d961a2f30ddca9204240a853314280f3",
+    "bytes": 459766,
+    "original_sha256": "cc10639fff481d0a56d6bcc2aefb21b486bddc689d4e893fcae146d2bb794171",
+    "metadata_edit": "params$base_dir changed to project-relative Simulations/2026; all numerical objects unchanged"
+  },
+  {
+    "path": "Simulations/2026/results/decomposition_quadratic_round_20260930_n100_het_dh0p5_tun_base/sim_nls_n100_J3_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/decomposition_quadratic_round_20260930_n100_het_dh0p5_tun_base/sim_nls_n100_J3_normal_het.rds",
+    "sha256": "b44ab24ac59e35043bdb7dee2b923c1ec1cdc695bdb9a99103dd437dff1921eb",
+    "bytes": 460566,
+    "original_sha256": "8c652fd58c58426fbeed81ccfc19023d459cdceb33ec1b040a81374eb2efe511",
+    "metadata_edit": "params$base_dir changed to project-relative Simulations/2026; all numerical objects unchanged"
+  },
+  {
+    "path": "Simulations/2026/results/decomposition_quadratic_round_20260930_n400_het_dh0p5_tun_base/sim_nls_n400_J2_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/decomposition_quadratic_round_20260930_n400_het_dh0p5_tun_base/sim_nls_n400_J2_normal_het.rds",
+    "sha256": "20d222fb1069732bec0cbdaa1308f30c397e67c48232ba9608e7dc65dd762bdb",
+    "bytes": 458811,
+    "original_sha256": "653c4d1c0c4a199faff2213d2c1b37f153fbee44fd2f31ed9e739c9d0ffe14bc",
+    "metadata_edit": "params$base_dir changed to project-relative Simulations/2026; all numerical objects unchanged"
+  },
+  {
+    "path": "Simulations/2026/results/decomposition_quadratic_round_20260930_n400_het_dh0p5_tun_base/sim_nls_n400_J3_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/decomposition_quadratic_round_20260930_n400_het_dh0p5_tun_base/sim_nls_n400_J3_normal_het.rds",
+    "sha256": "7fd319e7077b2631591dd5c34cbcedf22b3e7c6c164ab5bd67b08d31b0de3ad9",
+    "bytes": 459508,
+    "original_sha256": "589625676599309eea0689d36f0911eca7536bb42dc231c1b3c3792a238c283a",
+    "metadata_edit": "params$base_dir changed to project-relative Simulations/2026; all numerical objects unchanged"
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_base/sim_nls_n100_J0_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_base/sim_nls_n100_J0_normal_het.rds",
+    "sha256": "7d2b98ee6515afcbee0340961d10bf25e152e66bd4acdfbe2583b36cfc75bca9",
+    "bytes": 286760
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_base/sim_nls_n100_J1_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_base/sim_nls_n100_J1_normal_het.rds",
+    "sha256": "455ec5db4328e6149f10a7c162ced03e8adff3d54ad2b4ad9e3e12fc5cc33752",
+    "bytes": 323716
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_base/sim_nls_n100_J2_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_base/sim_nls_n100_J2_normal_het.rds",
+    "sha256": "dcb5df980dc2a9a43c0186c5f4eca99f5c0578ca428234e08654cf94e18d59e5",
+    "bytes": 323669
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_base/sim_nls_n100_J3_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_base/sim_nls_n100_J3_normal_het.rds",
+    "sha256": "44dcf0621478459a5cc670c3a92b91045b4282600a21778e562fd651571221fa",
+    "bytes": 323643
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_khigh_hlow/sim_nls_n100_J0_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_khigh_hlow/sim_nls_n100_J0_normal_het.rds",
+    "sha256": "e1c8f72b71b2484a3daa4acbf487af5d08cd9be49983eb95a17475bbca618a1c",
+    "bytes": 286428
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_khigh_hlow/sim_nls_n100_J1_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_khigh_hlow/sim_nls_n100_J1_normal_het.rds",
+    "sha256": "8362d43f89e77ad2ddd28d2a19409a4cb98dedd6bdce116a67e7e17544bd969c",
+    "bytes": 323697
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_khigh_hlow/sim_nls_n100_J2_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_khigh_hlow/sim_nls_n100_J2_normal_het.rds",
+    "sha256": "f0214468ffd750c66131a6fe57c57a16f5b75f40bb381dbfc81df960879d5df6",
+    "bytes": 323569
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_khigh_hlow/sim_nls_n100_J3_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_khigh_hlow/sim_nls_n100_J3_normal_het.rds",
+    "sha256": "a68701071905d4b45d256f3b67588a2672b2aeae1a34482e7e41e4a24e018c3f",
+    "bytes": 323608
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_klow_hhigh/sim_nls_n100_J0_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_klow_hhigh/sim_nls_n100_J0_normal_het.rds",
+    "sha256": "b7e4ccd268d25a4d81b69c926427dab14419219b78bedc645d05ca965bd726fe",
+    "bytes": 287071
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_klow_hhigh/sim_nls_n100_J1_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_klow_hhigh/sim_nls_n100_J1_normal_het.rds",
+    "sha256": "6a2349c59f9a4c3cd392617cd2a48a09fca518f608a8c2a3cba990f2377c68c3",
+    "bytes": 323783
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_klow_hhigh/sim_nls_n100_J2_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_klow_hhigh/sim_nls_n100_J2_normal_het.rds",
+    "sha256": "d3799278cb224b31be2052f4b6e8e130276f7ceb7f22e3b61469ab59f0885388",
+    "bytes": 323756
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_klow_hhigh/sim_nls_n100_J3_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_klow_hhigh/sim_nls_n100_J3_normal_het.rds",
+    "sha256": "2505b75193b8425c00036ac20648cfb156df1e833e8401b4dcafb2a89171b9c6",
+    "bytes": 323704
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_base/sim_nls_n400_J0_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_base/sim_nls_n400_J0_normal_het.rds",
+    "sha256": "15ef3d3e43043e6661bd3f7a7d883aae5b539e2d144b1b839e0a8153094eb373",
+    "bytes": 291881
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_base/sim_nls_n400_J1_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_base/sim_nls_n400_J1_normal_het.rds",
+    "sha256": "0ad1868e31625e30cd7497703c051caae8229b34fb32e10f393c99e8e545801a",
+    "bytes": 324102
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_base/sim_nls_n400_J2_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_base/sim_nls_n400_J2_normal_het.rds",
+    "sha256": "eb101af7efac8664fc24df272f746cee6e949270173a34b276f2e3f3ac653eff",
+    "bytes": 324174
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_base/sim_nls_n400_J3_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_base/sim_nls_n400_J3_normal_het.rds",
+    "sha256": "8440309ecf1026c88432ebe1c8fed2897bf9a400b440f7273acb55198cd1f35b",
+    "bytes": 324010
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_khigh_hlow/sim_nls_n400_J0_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_khigh_hlow/sim_nls_n400_J0_normal_het.rds",
+    "sha256": "cba2cfa7752fd7ab0a299f9deea8496653fc077aefd8322333d63946d6fe7296",
+    "bytes": 291631
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_khigh_hlow/sim_nls_n400_J1_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_khigh_hlow/sim_nls_n400_J1_normal_het.rds",
+    "sha256": "feba88aab4a8472ff087840c86d6201aa339c5ae014b7f447693d9f41c9add09",
+    "bytes": 323981
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_khigh_hlow/sim_nls_n400_J2_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_khigh_hlow/sim_nls_n400_J2_normal_het.rds",
+    "sha256": "b024e6fb3bd1f2a071ba8a43a2c52dda99ff2cfa9161f91634fa8a43dfdb8b58",
+    "bytes": 324186
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_khigh_hlow/sim_nls_n400_J3_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_khigh_hlow/sim_nls_n400_J3_normal_het.rds",
+    "sha256": "dbe8bc353a3066b281212921d246caf396fe14cb0ae17461a72237668826451d",
+    "bytes": 324064
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_klow_hhigh/sim_nls_n400_J0_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_klow_hhigh/sim_nls_n400_J0_normal_het.rds",
+    "sha256": "c85e769bdc54c7a1d6de4cf89988926a474e6955a06e8841e3ba01b1a088092d",
+    "bytes": 292007
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_klow_hhigh/sim_nls_n400_J1_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_klow_hhigh/sim_nls_n400_J1_normal_het.rds",
+    "sha256": "5202896a7623b3229589e22509499072ce070adc7a2bb0b458a989fc81f34213",
+    "bytes": 324065
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_klow_hhigh/sim_nls_n400_J2_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_klow_hhigh/sim_nls_n400_J2_normal_het.rds",
+    "sha256": "f5ef4bc19e9baa0a936e0fda9d3fb1055ec75804d677aa3cbca88ec1c3355cba",
+    "bytes": 323953
+  },
+  {
+    "path": "Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_klow_hhigh/sim_nls_n400_J3_normal_het.rds",
+    "stored": "reference/inputs/Simulations/2026/results/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_klow_hhigh/sim_nls_n400_J3_normal_het.rds",
+    "sha256": "6a461e0cfe9d7baa4b21b5d428db31b9698b6db083e0dbca2cba7dd635d8e898",
+    "bytes": 323951
+  },
+  {
+    "path": "Simulations/2026/tables/baseline_fast_qr_v1_local_20261007/rejection_rates.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/baseline_fast_qr_v1_local_20261007/rejection_rates.csv",
+    "sha256": "fff2002060643ce7d9d503555621a0dec154bfd744198b4f43931a942acb930e",
+    "bytes": 158564
+  },
+  {
+    "path": "Simulations/2026/tables/baseline_fast_qr_v1_local_20261007/status.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/baseline_fast_qr_v1_local_20261007/status.csv",
+    "sha256": "0bf7cce3d1f36c6ff978b137095985984a68d4c8f1db27e807b10c2ab613e52c",
+    "bytes": 120
+  },
+  {
+    "path": "Simulations/2026/tables/bootstrap_multiplier_dual_hc1_nls_het_n100_n400_h0h1_M1000_B399/bootstrap_unified_summary.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/bootstrap_multiplier_dual_hc1_nls_het_n100_n400_h0h1_M1000_B399/bootstrap_unified_summary.csv",
+    "sha256": "fed103da03a19c5fbbd4d0e7b60f72579083dc71a3749c860228b92e2708243d",
+    "bytes": 33306
+  },
+  {
+    "path": "Simulations/2026/tables/bootstrap_multiplier_dual_hc1_ols_hom_n100_n400_h0h1_M1000_B399/bootstrap_unified_summary.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/bootstrap_multiplier_dual_hc1_ols_hom_n100_n400_h0h1_M1000_B399/bootstrap_unified_summary.csv",
+    "sha256": "f7d43f7ed7a5b63adb0de92af4433e4e93eb6e4a5ee3ba8c9929885cf3e338d0",
+    "bytes": 33720
+  },
+  {
+    "path": "Simulations/2026/tables/bootstrap_unified_fast_hc1_nls_hom_n100_n400_h0h1_tuning_M1000_B399/bootstrap_unified_summary.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/bootstrap_unified_fast_hc1_nls_hom_n100_n400_h0h1_tuning_M1000_B399/bootstrap_unified_summary.csv",
+    "sha256": "8a8609ea57c0481352aa732aa4358755f6b6087b2d50bd206205ed123ce43444",
+    "bytes": 51109
+  },
+  {
+    "path": "Simulations/2026/tables/bootstrap_unified_fast_hc1_ols_het_n100_n400_h0h1_tuning_M1000_B399/bootstrap_unified_summary.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/bootstrap_unified_fast_hc1_ols_het_n100_n400_h0h1_tuning_M1000_B399/bootstrap_unified_summary.csv",
+    "sha256": "7065591f099d53fae026bcbbe1fc33f14b7a70698360320405bcb6c5900b13ad",
+    "bytes": 51346
+  },
+  {
+    "path": "Simulations/2026/tables/bootstrap_unified_fast_hc1_ols_hom_n100_n400_h0h1_tuning_M1000_B399/bootstrap_unified_summary.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/bootstrap_unified_fast_hc1_ols_hom_n100_n400_h0h1_tuning_M1000_B399/bootstrap_unified_summary.csv",
+    "sha256": "47e26517145b2cb4c88a7ed05b68835270f8c4b46f17c90c86a7c7e49b6497f7",
+    "bytes": 51039
+  },
+  {
+    "path": "Simulations/2026/tables/bootstrap_unified_fast_n100_n400_nls_het_h0h1_tuning_M1000_B399_hc1_hc2_noplus1/bootstrap_unified_summary.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/bootstrap_unified_fast_n100_n400_nls_het_h0h1_tuning_M1000_B399_hc1_hc2_noplus1/bootstrap_unified_summary.csv",
+    "sha256": "506b32c125dc4d489ba5c406d322befdec8f61fa9660332ada6e6130444167a3",
+    "bytes": 102584
+  },
+  {
+    "path": "Simulations/2026/tables/bootstrap_unified_full_hc1_n100_nls_het_h0h1_base_M500_B299_checkpointed/bootstrap_unified_summary.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/bootstrap_unified_full_hc1_n100_nls_het_h0h1_base_M500_B299_checkpointed/bootstrap_unified_summary.csv",
+    "sha256": "8481aca34045da0477d3ecdefbcf3aaa438d90bb469519480726e819d0a577aa",
+    "bytes": 10878
+  },
+  {
+    "path": "Simulations/2026/tables/bootstrap_unified_full_hc1_n400_nls_het_h0h1_base_M500_B299_checkpointed/bootstrap_unified_summary.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/bootstrap_unified_full_hc1_n400_nls_het_h0h1_base_M500_B299_checkpointed/bootstrap_unified_summary.csv",
+    "sha256": "9165f465b9419dc946dc65e6c08189eadd91583dbdea4d02195357522227027d",
+    "bytes": 10670
+  },
+  {
+    "path": "Simulations/2026/tables/conference_production_qr_v1_local_20261007/paired_comparisons.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/conference_production_qr_v1_local_20261007/paired_comparisons.csv",
+    "sha256": "346624a4e9d4edf7cd9cb636d4119fe86d8bc0140d358a34dffcf7ef3c97c7c6",
+    "bytes": 43887
+  },
+  {
+    "path": "Simulations/2026/tables/conference_production_qr_v1_local_20261007/rejection_rates.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/conference_production_qr_v1_local_20261007/rejection_rates.csv",
+    "sha256": "2ec5fe8da9f5087856a0159d287f63b3edbcb14329c1167b44f5667525685377",
+    "bytes": 47613
+  },
+  {
+    "path": "Simulations/2026/tables/conference_production_qr_v1_local_20261007/status.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/conference_production_qr_v1_local_20261007/status.csv",
+    "sha256": "7b1e50f29179401fd2493bac2d8cc616082fe11a9df67d9d5e96ffab71105be4",
+    "bytes": 99
+  },
+  {
+    "path": "Simulations/2026/tables/conference_quadratic_qr_v1_local_20261007/paired_comparisons.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/conference_quadratic_qr_v1_local_20261007/paired_comparisons.csv",
+    "sha256": "ce4efd0f061bd94d72d7720e9959ac02d59a51e84508a87c30594b616de810b3",
+    "bytes": 22867
+  },
+  {
+    "path": "Simulations/2026/tables/conference_quadratic_qr_v1_local_20261007/rejection_rates.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/conference_quadratic_qr_v1_local_20261007/rejection_rates.csv",
+    "sha256": "57964231a506d7cb9a0fad199fdfa7f0fc4ffcb6531311a6d373fe0496f7239b",
+    "bytes": 23917
+  },
+  {
+    "path": "Simulations/2026/tables/conference_quadratic_qr_v1_local_20261007/status.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/conference_quadratic_qr_v1_local_20261007/status.csv",
+    "sha256": "e563e93f1859fa9a88c95c674ceea6ce3afd756c585925bad3eb63bdd73feae9",
+    "bytes": 97
+  },
+  {
+    "path": "Simulations/2026/tables/conference_timing_qr_v1_local_20261007/runtime_summary.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/conference_timing_qr_v1_local_20261007/runtime_summary.csv",
+    "sha256": "49b239adff5d219d38bb8b0af86b295b604c7ea417bea84c6c69bd9e3692ec84",
+    "bytes": 2279
+  },
+  {
+    "path": "Simulations/2026/tables/conference_timing_quadratic_qr_v1_local_20261007/runtime_summary.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/conference_timing_quadratic_qr_v1_local_20261007/runtime_summary.csv",
+    "sha256": "5451a7c2fc8570c83d848e8520fd4f471b41250d2d840bbe6d3ea2481b24fb04",
+    "bytes": 2334
+  },
+  {
+    "path": "Simulations/2026/tables/controlled_overlap_larger_k_20261013/overlaps.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/controlled_overlap_larger_k_20261013/overlaps.csv",
+    "sha256": "d11f23c0afef04f7faee2ff7112c70e706e9480c811ce6fac172c34c0b14841d",
+    "bytes": 11931
+  },
+  {
+    "path": "Simulations/2026/tables/controlled_overlap_larger_k_20261013/rates.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/controlled_overlap_larger_k_20261013/rates.csv",
+    "sha256": "6d38537a8ca8c967497786c20706169ac7e3899dbb5d13643e790ff4b8524b33",
+    "bytes": 152858
+  },
+  {
+    "path": "Simulations/2026/tables/ee_kernel_univariate_20261013/diagnostics.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/ee_kernel_univariate_20261013/diagnostics.csv",
+    "sha256": "77e796c9ecefa833f6b4470c747044ae46d5125b5c7b21e906f862a4f427a4cf",
+    "bytes": 93789
+  },
+  {
+    "path": "Simulations/2026/tables/ee_kernel_univariate_20261013/rates.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/ee_kernel_univariate_20261013/rates.csv",
+    "sha256": "2c167793e9b55bf06ad20cd47626ca9313417866e88ae24b306516e94147b9b7",
+    "bytes": 957657
+  },
+  {
+    "path": "Simulations/2026/tables/ee_series_additive_20261013/rates.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/ee_series_additive_20261013/rates.csv",
+    "sha256": "654cea53603dba2a5d18333efcec8fd158d097622c2564e63ca35b74a1f835e5",
+    "bytes": 829563
+  },
+  {
+    "path": "Simulations/2026/tables/ellison_ellison_J5_20260930/ellison_ellison_progress.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/ellison_ellison_J5_20260930/ellison_ellison_progress.csv",
+    "sha256": "acee15102e0d205c9b274bbe405a6746f1bc2dd4d0b9c7521dab105df0866855",
+    "bytes": 91
+  },
+  {
+    "path": "Simulations/2026/tables/ellison_ellison_J5_20260930/ellison_ellison_replications.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/ellison_ellison_J5_20260930/ellison_ellison_replications.csv.gz",
+    "sha256": "f5cf3e29bc280f816d314a8fd03d1b7d9aac17ff2ebf8c5566c0f1cc14becf6a",
+    "bytes": 3038170
+  },
+  {
+    "path": "Simulations/2026/tables/ellison_ellison_main_20260930/ellison_ellison_progress.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/ellison_ellison_main_20260930/ellison_ellison_progress.csv",
+    "sha256": "46141de1d3fa6e3ea36eafdffa477a6e159da91230d54c46d2086f988a93c6fc",
+    "bytes": 204
+  },
+  {
+    "path": "Simulations/2026/tables/ellison_ellison_main_20260930/ellison_ellison_replications.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/ellison_ellison_main_20260930/ellison_ellison_replications.csv.gz",
+    "sha256": "2fdbd65a8dd6e62340191ee960cd5177956297f707a77838b8c59907175018d4",
+    "bytes": 12094645
+  },
+  {
+    "path": "Simulations/2026/tables/fourth_diagonal_diagnostic_ols_h0_n100_n400_M1000_chisq4_exp_hc1/fourth_diagonal_summary.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/fourth_diagonal_diagnostic_ols_h0_n100_n400_M1000_chisq4_exp_hc1/fourth_diagonal_summary.csv",
+    "sha256": "d6588bc7d7ccf1bbdbdf0c4419bad4ddc24db1539bb91550e102d031cab41003",
+    "bytes": 33293
+  },
+  {
+    "path": "Simulations/2026/tables/growing_het_additive_capped_20261128/rates.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/growing_het_additive_capped_20261128/rates.csv.gz",
+    "sha256": "204a25f015b853b90999cc33e7a50ce1b120eb506637f062338b4ddb75cd9df6",
+    "bytes": 1027843
+  },
+  {
+    "path": "Simulations/2026/tables/growing_het_kernel_calibrated_20261201/rates.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/growing_het_kernel_calibrated_20261201/rates.csv",
+    "sha256": "0a894414908307a778bcdb52eb380cb4d41b06182ec4613b46b90ed84a180305",
+    "bytes": 2505
+  },
+  {
+    "path": "Simulations/2026/tables/growing_het_univariate_20261013/rates.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/growing_het_univariate_20261013/rates.csv",
+    "sha256": "864d036c92c8dde7a653825f5d74911376574b3d944a02ed684a6c131f12e288",
+    "bytes": 489279
+  },
+  {
+    "path": "Simulations/2026/tables/hc_sensitivity_main_20261008/rejection_rates.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/hc_sensitivity_main_20261008/rejection_rates.csv",
+    "sha256": "20322ccf82470da0b34c1694ecf59649006727c1b78b0f940062fa5aba71ab52",
+    "bytes": 159787
+  },
+  {
+    "path": "Simulations/2026/tables/hc_sensitivity_main_20261008/status.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/hc_sensitivity_main_20261008/status.csv",
+    "sha256": "b14d9b9d786ed51a3aaf862bd0082ae56178bf1e5a2f179ebc35f9402e02b476",
+    "bytes": 120
+  },
+  {
+    "path": "Simulations/2026/tables/hc_sensitivity_main_20261008/verification.txt",
+    "stored": "reference/inputs/Simulations/2026/tables/hc_sensitivity_main_20261008/verification.txt",
+    "sha256": "1fd3eabc922769c9e7df06bfc156c55842d153ad220cc57baaa3a920b82f10cd",
+    "bytes": 356
+  },
+  {
+    "path": "Simulations/2026/tables/kernel_calibrated_n400_20261129/summary.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/kernel_calibrated_n400_20261129/summary.csv",
+    "sha256": "840e407fc53749f3c3632ea9bf274a9e22036c7de0da11f0e4e7ee023bb0c9bb",
+    "bytes": 1083
+  },
+  {
+    "path": "Simulations/2026/tables/matched_kernel_20261014/bandwidth_summary.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/matched_kernel_20261014/bandwidth_summary.csv",
+    "sha256": "cfb622d27a5ae3429d73b09f0c718c3b35170f2638b4b1dc818ed735628ba291",
+    "bytes": 1995
+  },
+  {
+    "path": "Simulations/2026/tables/matched_kernel_20261014/rates.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/matched_kernel_20261014/rates.csv",
+    "sha256": "8cd4a0f447900a8508e5a93e447243ef7d78d51d7a30566f64f679e8060ee0e6",
+    "bytes": 138357
+  },
+  {
+    "path": "Simulations/2026/tables/nonnested_series_larger_k_20261013/overlaps.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/nonnested_series_larger_k_20261013/overlaps.csv",
+    "sha256": "54dea41d34407acdf4f39a16c280a396818674c91ad2386406ca2a69816ff06d",
+    "bytes": 4578
+  },
+  {
+    "path": "Simulations/2026/tables/nonnested_series_larger_k_20261013/rates.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/nonnested_series_larger_k_20261013/rates.csv",
+    "sha256": "211ea54a115c16848c53c9593282c0830f7e93c581f922fac0f8687c4c41e780",
+    "bytes": 50507
+  },
+  {
+    "path": "Simulations/2026/tables/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_base/size_all_nls_n100_normal_het.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_base/size_all_nls_n100_normal_het.csv",
+    "sha256": "141a522911dcc1e7247514d3744452faf0a38f17819edaec074bb2fb0cdb77d7",
+    "bytes": 1379
+  },
+  {
+    "path": "Simulations/2026/tables/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_khigh_hlow/size_all_nls_n100_normal_het.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_khigh_hlow/size_all_nls_n100_normal_het.csv",
+    "sha256": "45b32413d2c0fd1f85f1fde401d7d19f0472f0cadc8e2d9d96dbcf975ec9ed68",
+    "bytes": 1379
+  },
+  {
+    "path": "Simulations/2026/tables/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_klow_hhigh/size_all_nls_n100_normal_het.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_klow_hhigh/size_all_nls_n100_normal_het.csv",
+    "sha256": "6e3a48bb8e51bd4f00d969f96fcbb0fbd94aa36bbf09932bc2ed0b40f90b07f6",
+    "bytes": 1382
+  },
+  {
+    "path": "Simulations/2026/tables/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_base/size_all_nls_n400_normal_het.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_base/size_all_nls_n400_normal_het.csv",
+    "sha256": "15a9382c9127c696c727bcf98ab7c578a753927ad6cfbf5315e72c9d6803dab6",
+    "bytes": 1383
+  },
+  {
+    "path": "Simulations/2026/tables/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_khigh_hlow/size_all_nls_n400_normal_het.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_khigh_hlow/size_all_nls_n400_normal_het.csv",
+    "sha256": "56ac4463be176805f4f72cbbec5afe86c37bb9a4862e823161f656f897573b30",
+    "bytes": 1379
+  },
+  {
+    "path": "Simulations/2026/tables/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_klow_hhigh/size_all_nls_n400_normal_het.csv",
+    "stored": "reference/inputs/Simulations/2026/tables/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_klow_hhigh/size_all_nls_n400_normal_het.csv",
+    "sha256": "3a9316b34b2918f6c513eaa8dd12e19c0a22854f0dfed6a603b7ec7e0d529e16",
+    "bytes": 1383
+  }
+]

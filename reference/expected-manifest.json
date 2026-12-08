@@ -1,0 +1,210 @@
+[
+  {
+    "path": "Simulations/2026/figures/conference_bootstrap_paper_20261008/fixed_vs_full_power.pdf",
+    "sha256": "0f86a2f0fc6d6c4790bc7056c68d9f75dd6b9eded85007ec313550a40222acac"
+  },
+  {
+    "path": "Simulations/2026/figures/conference_bootstrap_paper_20261008/fixed_vs_full_size.pdf",
+    "sha256": "7b607439c7bee16cd8cdb78e9aac5ff1cdfa630df85e5e3b2ca2e20d05fe7745"
+  },
+  {
+    "path": "Simulations/2026/figures/decomposition_paper_20261006/hw_paths_constant_n400_J3.png",
+    "sha256": "56349ab0f0f025d01dfcfee2692b2b0fb938763c360b0bcf615f06b1f2b706ae"
+  },
+  {
+    "path": "Simulations/2026/figures/decomposition_paper_20261006/hw_paths_quadratic_n400_J3.png",
+    "sha256": "fb69948c2103dbf321c669d4685755b9a7b327d63c3194fa2ac9af80305c6915"
+  },
+  {
+    "path": "Simulations/2026/figures/ellison_ellison_paper_20261006/ee_kernel_histograms_n100.pdf",
+    "sha256": "b9b8171411fd00f58b49cdad6914b713b4a7115435e17b49595ad25c473a269b"
+  },
+  {
+    "path": "Simulations/2026/figures/ellison_ellison_paper_20261006/ee_kernel_histograms_n400.pdf",
+    "sha256": "dbcbe453d46777b2c9a3f95b379d1154f9a44de303b5c14ab9cb5af6b439e3de"
+  },
+  {
+    "path": "Simulations/2026/figures/size_adjusted_power_nls_het_20261006/power_gaps_n100.png",
+    "sha256": "ba0f0a8d3a571cd1e2c98dc79d365bd459998ece5195950227b3fd5fe5b9d962"
+  },
+  {
+    "path": "Simulations/2026/figures/size_adjusted_power_nls_het_20261006/power_gaps_n400.png",
+    "sha256": "d7bea6dd193e69953df7282c2e9abc4b071c4f8f738903b8182bc84a0b6b66d3"
+  },
+  {
+    "path": "Simulations/2026/figures/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_base/hw_feas_conv_corr_compact_panel_nls_n100_normal_het.pdf",
+    "sha256": "6ee3595eb25d16100a1323273c4875e17e79627e9576daa329a6c499bb74adc6"
+  },
+  {
+    "path": "Simulations/2026/figures/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_base/ker_feas_conv_corr_compact_panel_nls_n100_normal_het.pdf",
+    "sha256": "9c95a8b32e8c4e338b64345f60a7199f6615aff97bcdc0db3061744a3d794bbe"
+  },
+  {
+    "path": "Simulations/2026/figures/stage2_final_hc1_h0p1_g0p3_n100_het_dh0p5_tun_base/sl_feas_conv_corr_compact_panel_nls_n100_normal_het.pdf",
+    "sha256": "438ab77ecfe08746b216f315afdf4ad4092b33d8e77a4f1c503836e60bb50a20"
+  },
+  {
+    "path": "Simulations/2026/figures/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_base/hw_feas_conv_corr_compact_panel_nls_n400_normal_het.pdf",
+    "sha256": "c00e767a479517fbf103c862aa9b2b59cf0c2e28313e7c5d1763c3cc417b2ade"
+  },
+  {
+    "path": "Simulations/2026/figures/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_base/ker_feas_conv_corr_compact_panel_nls_n400_normal_het.pdf",
+    "sha256": "7ce1962b763feaa767c77e07265f906023d86c0c8c799c3517464c8fa38d039e"
+  },
+  {
+    "path": "Simulations/2026/figures/stage2_final_hc1_h0p1_g0p3_n400_het_dh0p5_tun_base/sl_feas_conv_corr_compact_panel_nls_n400_normal_het.pdf",
+    "sha256": "09ea56f04edbb2beb8c3a130c9f2d9b2bc63cac17ac38cc5df9cf6d62d4952b5"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/baseline_fast_constant_h0.tex",
+    "sha256": "a4bc884785457e182e80f0d541b2480b8b0f1d3f67f3a7cb7466e194092135d7"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/baseline_fast_constant_h1.tex",
+    "sha256": "2a31bbe9c6b492101c6b84582562dc0472c66ba2033a13e6f441ac80b0a22d75"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/baseline_fast_quadratic_h0.tex",
+    "sha256": "1a93225ed04c20dd5c27cc82cdacee3f6882e233e9060e9066f7e64c9d5ea80a"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/baseline_fast_quadratic_h1.tex",
+    "sha256": "e71674e80f82c83b3dab7d382b0917b177be0514766848595796d8177330aab2"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/conference_bootstrap_constant_h0.tex",
+    "sha256": "34df684aca0e110d261e693e179a5faefae6b1fe03894910d72a6ff33130a0c7"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/conference_bootstrap_constant_h1.tex",
+    "sha256": "81009b1cde3dd3a7cb1e9982148497317dbfd5b10f1aa54aab68fd69ed7a99bb"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/conference_bootstrap_h0.tex",
+    "sha256": "90367a48588eeb4dc2718d90962e003f860aa733dce5826e53046b107c9f0474"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/conference_bootstrap_h1.tex",
+    "sha256": "513c5166445d72696755e2385bb850d4c6dde2210265119f171230a16062a078"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/conference_bootstrap_normalization.tex",
+    "sha256": "cd4c03d09005aca793b6060afada4ddb9d404bde94dc01ad9c7236f3f99abe25"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/conference_bootstrap_timing.tex",
+    "sha256": "70e9429ae01f1d38280aff36e4aa53403ca14e2bc22d54ffa4f3b36cafd965df"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/conference_bootstrap_tracking_constant.tex",
+    "sha256": "25579f8d7772bd8af9a23fcb7da8975551804d6fdfc1535d7d1a943caa9570da"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/conference_bootstrap_tracking_quadratic.tex",
+    "sha256": "22d21972b04fddf0315e90b9afb32f9003853c3044b10cda8181c104d513908a"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/decomposition_constant_size.tex",
+    "sha256": "d2bb49e40bd1008e9d4f463291c167a13dde11b16e8bd8886d64eb72333b36d5"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/decomposition_main_rmse.tex",
+    "sha256": "225f4308ca7d7869845c5bcc84549ba819801360f442cb2a88618f9f920aa4a2"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/decomposition_main_size.tex",
+    "sha256": "104d82ef2687e9bf8ac878aabb8b4626a06364431532285ab8c3d9df8b9636c5"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/decomposition_supplement_size.tex",
+    "sha256": "836ace25e5e9633124179ff5d3e66db63712688889fdcb4261255ed9d9d5b9c5"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/ellison_ellison_main_table.tex",
+    "sha256": "78800309c0fd1432897bab241db8ae799ed2772fb6e5108ca4be40f804e8a403"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/ellison_ellison_oracle_agreement.tex",
+    "sha256": "18c0ee6ce25b628ec6e83b8ddd7fde32f9130a0c79169086cf3e8288f846fbc0"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/ellison_ellison_supplement_table.tex",
+    "sha256": "1907b43de6f78f092686f5576b8ea1fd65cba6e58eee3f9246534ee0f9f3cda6"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/et_growing_additive.tex",
+    "sha256": "e0015228cc887d661654b6f0f076ae6a2f0d9ced0fb4d1f083b17c90b2b65f9b"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/et_growing_heteroskedastic.tex",
+    "sha256": "0dd8628058a9c2173b1019c5756c1ab47f9d0b45fab9c2331540341aa8846e56"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/et_growing_overlap.tex",
+    "sha256": "5b60525094c29fced81c25ce0b6f8da20ebec05c4144c87611413aecd65aabb0"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/et_growing_univariate.tex",
+    "sha256": "5e11226bd9b1a67f3a7ad35b4bfa64e56cc31cdbed4b06f5ff6e232cb58961fc"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/et_supp_additive_power.tex",
+    "sha256": "f636ae1385e4f73339005255e15704dc735df48682d2865c8b4420a511c074a4"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/et_supp_growth_four_half.tex",
+    "sha256": "6a84e9d778eee0ba88783974d083e8e7c834abeee77d3b75f4e8dc886dea08e8"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/et_supp_growth_four_quarter.tex",
+    "sha256": "a49d747d780453f0d708d90e4b928c9829488ff56fdff090f4d74f5426fd481c"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/et_supp_growth_third_half.tex",
+    "sha256": "df04d6176a86fd0b4a72f2efda3db03d0b8f01a7d842c9c432d80ca62e82647d"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/et_supp_growth_third_quarter.tex",
+    "sha256": "1124b31199f69965c3fe2be374a0b543d69597aa5b96c61cf94ae95a500f2502"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/et_supp_hc.tex",
+    "sha256": "a0e2e6e5127d4527800962b36b83fc4791b9be1b6407a7d320a25f2208686498"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/et_supp_kernel.tex",
+    "sha256": "34f72187f9f0e82d10e523dbbee36b3978c80647b1ec5b5d534c7e9df9a7c4f9"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/et_supp_kernel_matching.tex",
+    "sha256": "f837cc3cdbee8c1cf494f11e102c1825cbbf81cd7b541c595804ee3c7dc1825f"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/hc_sensitivity_constant_h0.tex",
+    "sha256": "973ce270c3090ce33d976b61fa07959bc6611e0a2a6817ad0d9997214594d08b"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/hc_sensitivity_constant_h1.tex",
+    "sha256": "96406c0b136d62da87a00c2b4bded908c4c6c1134341d4cea8bf2375ea603123"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/hc_sensitivity_quadratic_h0.tex",
+    "sha256": "0d5389c84076d2f3a6fa57a17e7f21ae30c3d84701e34dd301a7b7d9f1c307cc"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/hc_sensitivity_quadratic_h1.tex",
+    "sha256": "6a81c206f5fd93e4b05df7598d95ed898fd2250d864e6797ef3e736dfe10ab01"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/stage2_final_g0p3_bootstrap_multiplier_tables_appendix.tex",
+    "sha256": "d74a7efc7d118dcc4ae1cd724e210846e748127e85bba9b3cabd42cfa6e57eeb"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/stage2_final_g0p3_distribution_figures_nls_het.tex",
+    "sha256": "fbb1e6e26831b7645aaec16593d21fe3c954f8bed5031d2e0f19c8f4f3859ad8"
+  },
+  {
+    "path": "Simulations/2026/paper_inputs/stage2_final_g0p3_distribution_figures_nls_het_supplement.tex",
+    "sha256": "3cd7cddaa2c75e5220dd77749cfe06c03409a33398fcc6117a080652b933978f"
+  }
+]

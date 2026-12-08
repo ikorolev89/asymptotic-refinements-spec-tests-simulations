@@ -1,0 +1,49 @@
+% Generated from hc_sensitivity_main_20261008 by make_hc_sensitivity_output.R.
+\begin{table}[H]
+\centering\scriptsize\singlespacing
+\caption{Nonconstant Mean: Raw Power and HC Conventions}\label{tbl_hc_quadratic_h1}
+\begingroup\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrrrrrr@{}}
+\hline
+\multicolumn{13}{l}{\textbf{Panel A: $n=100$}} \\
+\hline
+ & \multicolumn{4}{c}{Corr. normal} & \multicolumn{4}{c}{Fixed boot.} & \multicolumn{4}{c}{Intermediate} \\
+\cline{2-5}\cline{6-9}\cline{10-13}
+$J$ & HC0 & HC1 & HC2 & HC3 & HC0 & HC1 & HC2 & HC3 & HC0 & HC1 & HC2 & HC3 \\
+\hline
+\multicolumn{13}{c}{\emph{Hong--White}} \\
+2 & 0.179 & 0.149 & 0.152 & 0.133 & 0.216 & 0.188 & 0.188 & 0.156 & 0.187 & 0.187 & 0.190 & 0.191 \\
+3 & 0.136 & 0.120 & 0.115 & 0.089 & 0.160 & 0.136 & 0.136 & 0.113 & 0.141 & 0.140 & 0.139 & 0.135 \\
+\hline
+\multicolumn{13}{c}{\emph{Sun--Li}} \\
+2 & 0.223 & 0.217 & 0.217 & 0.213 & 0.195 & 0.188 & 0.187 & 0.181 & 0.187 & 0.187 & 0.187 & 0.186 \\
+3 & 0.164 & 0.161 & 0.160 & 0.152 & 0.146 & 0.138 & 0.136 & 0.133 & 0.140 & 0.141 & 0.139 & 0.134 \\
+\hline
+\multicolumn{13}{c}{\emph{Kernel}} \\
+2 & 0.210 & 0.203 & 0.204 & 0.192 & 0.181 & 0.177 & 0.178 & 0.173 & 0.174 & 0.174 & 0.175 & 0.175 \\
+3 & 0.160 & 0.154 & 0.156 & 0.151 & 0.147 & 0.143 & 0.146 & 0.142 & 0.144 & 0.144 & 0.144 & 0.143 \\
+\hline
+\multicolumn{13}{l}{\textbf{Panel B: $n=400$}} \\
+\hline
+ & \multicolumn{4}{c}{Corr. normal} & \multicolumn{4}{c}{Fixed boot.} & \multicolumn{4}{c}{Intermediate} \\
+\cline{2-5}\cline{6-9}\cline{10-13}
+$J$ & HC0 & HC1 & HC2 & HC3 & HC0 & HC1 & HC2 & HC3 & HC0 & HC1 & HC2 & HC3 \\
+\hline
+\multicolumn{13}{c}{\emph{Hong--White}} \\
+2 & 0.699 & 0.689 & 0.689 & 0.680 & 0.690 & 0.673 & 0.673 & 0.667 & 0.682 & 0.682 & 0.682 & 0.681 \\
+3 & 0.704 & 0.692 & 0.692 & 0.683 & 0.704 & 0.692 & 0.689 & 0.679 & 0.689 & 0.689 & 0.691 & 0.691 \\
+\hline
+\multicolumn{13}{c}{\emph{Sun--Li}} \\
+2 & 0.729 & 0.728 & 0.728 & 0.721 & 0.682 & 0.676 & 0.677 & 0.675 & 0.680 & 0.680 & 0.680 & 0.680 \\
+3 & 0.735 & 0.733 & 0.733 & 0.731 & 0.695 & 0.693 & 0.693 & 0.690 & 0.691 & 0.691 & 0.691 & 0.692 \\
+\hline
+\multicolumn{13}{c}{\emph{Kernel}} \\
+2 & 0.725 & 0.724 & 0.724 & 0.721 & 0.698 & 0.694 & 0.695 & 0.692 & 0.695 & 0.695 & 0.696 & 0.696 \\
+3 & 0.763 & 0.762 & 0.762 & 0.760 & 0.725 & 0.719 & 0.721 & 0.718 & 0.722 & 0.722 & 0.724 & 0.722 \\
+\hline
+\end{tabular*}\par\endgroup
+\medskip
+\begin{minipage}{0.98\textwidth}
+\footnotesize\singlespacing \emph{Notes:} Rejection probabilities at the nominal 5\% level for heteroskedastic NLS with $m_0(x)=\exp(-0.75+2x-x^2)$ under $Y=m_0(X)+0.3\cos(2\pi X)+\varepsilon$; power is not size-adjusted. All columns use baseline smoothing: $k_n=12,20$ at $n=100,400$ and $h_n=0.1n^{-1/5}$. Let $q=J+1$ and $\ell_i=1-[\hat M_Z]_{ii}$. HC0, HC1, HC2 and HC3 multiply squared residuals by $1$, $n/(n-q)$, $(1-\ell_i)^{-1}$ and $(1-\ell_i)^{-2}$, respectively. Each convention is used for observed normalization and bootstrap error generation. Intermediate bootstrap applies the same HC rule to projected bootstrap residuals, using the original derivative projection. There are $M=1000$ common valid samples per cell, $B=399$ common Rademacher draws, and no exclusions or full-bootstrap refits. Samples and multipliers are shared across conventions and procedures. Rate Monte Carlo SEs are $\{\hat p(1-\hat p)/M\}^{1/2}$; method differences use paired samples.
+\end{minipage}
+\end{table}

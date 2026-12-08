@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+Rplots.pdf
+.venv/
+/output/
+/Simulations/2026/results/
+/Simulations/2026/tables/
+/Simulations/2026/figures/
+/Simulations/2026/paper_inputs/

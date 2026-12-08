@@ -1,0 +1,7 @@
+PASS: complete samples: 24000
+Saved/current computational source hashes match.
+All HC methods use common valid samples with no exclusions or incomplete bootstrap draws.
+HC1 individual decisions and p-values matched to the existing baseline: 216000
+Maximum observed-statistic difference: 0
+Maximum critical-value difference: 0
+Run elapsed seconds: 1492.715

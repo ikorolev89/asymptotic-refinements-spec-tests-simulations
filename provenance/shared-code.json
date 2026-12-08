@@ -1,0 +1,242 @@
+[
+  {
+    "file": "Simulations/2026/analyze_size_adjusted_power.R",
+    "sha256": "bf79985a1f38004b1323bf0bdb5edd6f0f22f07452eedabe41573279974668ff"
+  },
+  {
+    "file": "Simulations/2026/build_compact_nls_figures.R",
+    "sha256": "3e88aae68ded155035b6a29fc7d6f1eb5a73869fef6097d5671f9554a6871b76"
+  },
+  {
+    "file": "Simulations/2026/build_conference_paper_inputs.R",
+    "sha256": "a58d80c6c8a92a7298e55e8018e2c165fc42e68e136260e6e0f55f16c48d8284"
+  },
+  {
+    "file": "Simulations/2026/build_decomposition_paper_inputs.R",
+    "sha256": "8ea55da3651e45221f764939c2d9bad7628217f87ff109628e80f71ec0305708"
+  },
+  {
+    "file": "Simulations/2026/build_ellison_ellison_paper_inputs.R",
+    "sha256": "19adadbd78fb5461fcc1c9da6fd66c3d80e2eebce9f7f9a3b97abb5d0bc520d0"
+  },
+  {
+    "file": "Simulations/2026/build_et_growing_paper_inputs.py",
+    "sha256": "d9249e16cfa0b73f382e8c9c9c4791ae268d08879eada487ecbb1ec2909a0352"
+  },
+  {
+    "file": "Simulations/2026/build_paper_inputs.R",
+    "sha256": "787cdc9478091e9fe4111573759798a14b5a7c1e7674892294727896e0381e7b"
+  },
+  {
+    "file": "Simulations/2026/check_additive_dimension.R",
+    "sha256": "0c4f91a0b4d37d53862c11afd3c9d0ba52ed7f560be0b227d5adac7214dff029"
+  },
+  {
+    "file": "Simulations/2026/check_baseline_fast.R",
+    "sha256": "47d4b8171aaebbc80b2e0b02413f5f041f15b7cd3a914cf1ddca2700b7045358"
+  },
+  {
+    "file": "Simulations/2026/check_conference_bootstrap.R",
+    "sha256": "e2e999bd22d21316b34a5646ea49022e7f05fd9db81a22c46284833f7662dfd2"
+  },
+  {
+    "file": "Simulations/2026/check_controlled_overlap.R",
+    "sha256": "2ab58966c8fb71077eea512f8aa851682b5fbf7edc373d55b31b176b590aa223"
+  },
+  {
+    "file": "Simulations/2026/check_decomposition.R",
+    "sha256": "012b48ea30756f55501a0b3cf567656a393ae81c39973666841e0835ed403fbf"
+  },
+  {
+    "file": "Simulations/2026/check_ee_growing_kernel.R",
+    "sha256": "42ed35685aa4cc61c8064a569e076dd2fe682a0f5ee33ce45fe7b373d26f89b8"
+  },
+  {
+    "file": "Simulations/2026/check_ellison_ellison.R",
+    "sha256": "b6f9f086dbec87bf0be7c8e14795c8cf81420742a4456f0505017d5f240e97c6"
+  },
+  {
+    "file": "Simulations/2026/check_growing_heteroskedastic.R",
+    "sha256": "149f111d02ce7941563932c97f57352f3ea50a669b183e22a89aa75a2143ae77"
+  },
+  {
+    "file": "Simulations/2026/check_growing_series.R",
+    "sha256": "619d3a8dbe1e02d0011713752c65fd207203fe4730ec1aef6cf0196ae7f0ed26"
+  },
+  {
+    "file": "Simulations/2026/check_hc_sensitivity.R",
+    "sha256": "3ccc830e00a4caa7002fb42b5c8c87f1ad2802c4f9bd0f568360c133bcf76a0a"
+  },
+  {
+    "file": "Simulations/2026/check_matched_kernel.R",
+    "sha256": "cb969957309e8420eddc772a78447bd8ed1a0fc3cf42fac19ed254c9420b0580"
+  },
+  {
+    "file": "Simulations/2026/check_nls_solver.R",
+    "sha256": "a8b0a0ba9767816c59c7cbfd02a6128804b0fc5e9667c8a07169613c36e3fca1"
+  },
+  {
+    "file": "Simulations/2026/check_nonnested_series.R",
+    "sha256": "79046362f7380ceb7bab37aff3ec5c7eeaf898c3b26f404c8fe303b6834e1bf8"
+  },
+  {
+    "file": "Simulations/2026/conference_bootstrap_core.R",
+    "sha256": "b74577c0efd53b806b9330dfd5f35903250dc60f23e149a194d3dfca83df7863"
+  },
+  {
+    "file": "Simulations/2026/functions.R",
+    "sha256": "59397cb3ae2915954e01fbae6141e78a2eb841f9c68a1a7ce305a1d055d8c040"
+  },
+  {
+    "file": "Simulations/2026/make_additive_dimension_output.R",
+    "sha256": "b9298d4d7861b4a430c0f41148f51357e247071220f286296bc5dbac8d7a7a4f"
+  },
+  {
+    "file": "Simulations/2026/make_baseline_fast_output.R",
+    "sha256": "6e1f2783435f1069773d94f1e73a37a7fc8cd8ea34d4eb6b82b79b3d7bba0082"
+  },
+  {
+    "file": "Simulations/2026/make_bootstrap_decomposition_output.R",
+    "sha256": "02597545f347b2cdbd5f57080d436f0b399c2856aee04cf6b461f24663b9b622"
+  },
+  {
+    "file": "Simulations/2026/make_controlled_overlap_output.R",
+    "sha256": "6c015da03c0e65475091c2fa421af34b7bdc41025e4b54b01cc62ee219870f59"
+  },
+  {
+    "file": "Simulations/2026/make_decomposition_output.R",
+    "sha256": "52a349f9c700b554fbe1d0c7cf2201c8cb49662ac97a0cfb61ad33ba569ccd79"
+  },
+  {
+    "file": "Simulations/2026/make_ee_growing_kernel_output.R",
+    "sha256": "0791b180ffe288fa192e006b3b9101f48f11a90268c9063a5dc31d8dc1b5708c"
+  },
+  {
+    "file": "Simulations/2026/make_ellison_ellison_output.R",
+    "sha256": "438ef4ecdcb1b9d2e05e632b30a0fd0649a102cae6679df913e0778df3442ab6"
+  },
+  {
+    "file": "Simulations/2026/make_growing_heteroskedastic_output.R",
+    "sha256": "18a5e9be20e05b95206d27c00fc7f4ad6d6a8493e5d178061317b476b49946fe"
+  },
+  {
+    "file": "Simulations/2026/make_growing_series_output.R",
+    "sha256": "f3ec68695ff032894faf820ca422a4838103f1c0be00a67c16f8e3a0df0ff5bf"
+  },
+  {
+    "file": "Simulations/2026/make_hc_sensitivity_output.R",
+    "sha256": "991ac4daf80358af8ec526fb1f043b6f7b22c0f82d31032e1fe19efa4dc11ce1"
+  },
+  {
+    "file": "Simulations/2026/make_kernel_calibrated_n400_output.py",
+    "sha256": "45a4748733fec5aeee368200535af72fdf24ca375daea4b9818d721ce04affa7"
+  },
+  {
+    "file": "Simulations/2026/make_matched_kernel_output.py",
+    "sha256": "d08a427af00b092cecd2591b16a04ad8c7882c9404caab909a887f08d9a5b392"
+  },
+  {
+    "file": "Simulations/2026/make_nonnested_series_output.R",
+    "sha256": "0d5e5ddb7ce8e8f359b8cd7ea8d086d63a2f468fe43478d7fe348bd2a33ef86b"
+  },
+  {
+    "file": "Simulations/2026/make_output.R",
+    "sha256": "c2b9259770c36f2a65114f1d0f84a7b42c2acc04e7ddb75b84ed148487755d1b"
+  },
+  {
+    "file": "Simulations/2026/make_tuning_tables.R",
+    "sha256": "bf7373e59fda7112e7e91fe6ad55500e13de3e84f41ccb0f8aea92ebb3a874ae"
+  },
+  {
+    "file": "Simulations/2026/plot_matched_kernel.R",
+    "sha256": "e25addec5caeb1309df5ae8729ce9dbff5c74ae6cf8c61ab86db08d1b87edcd1"
+  },
+  {
+    "file": "Simulations/2026/presets.R",
+    "sha256": "2c1ee2f35028042c1bf26f02c5b6db70c39541ca72d5ee7b91a4bdeb80f44fe8"
+  },
+  {
+    "file": "Simulations/2026/run_additive_dimension.R",
+    "sha256": "3a2b5bca6a02bf680ba2d50fb7685bfc573e0545c630e92bb0b38d29627d2363"
+  },
+  {
+    "file": "Simulations/2026/run_baseline_fast.R",
+    "sha256": "cfb0f9038f8f95c26ceff64a1251822799b75f4459a9b984c020b37e0ac127a9"
+  },
+  {
+    "file": "Simulations/2026/run_batch.R",
+    "sha256": "72c654ca909c0f0b5989cabf0c5b253ead15ba2a365ce0e17016ac5ab53acc42"
+  },
+  {
+    "file": "Simulations/2026/run_bootstrap_decomposition.R",
+    "sha256": "888976c78671bb4fe2f54575764775e2311d5f4e7bf78193494f20ce8df8e952"
+  },
+  {
+    "file": "Simulations/2026/run_bootstrap_unified.R",
+    "sha256": "c23df8a90b83a4717d8a2c1d572cd636c2946fe8b34797dd0e62f384ee34682e"
+  },
+  {
+    "file": "Simulations/2026/run_conference_bootstrap.R",
+    "sha256": "7a5cb840fe16ef2169011e67eb76ae7f830d0bf8b49507d065a921f39aa0febf"
+  },
+  {
+    "file": "Simulations/2026/run_controlled_overlap.R",
+    "sha256": "dc6e7993857614243b7762b897502a2f94166a50b6e6dd84bb364eea8cdbb8c1"
+  },
+  {
+    "file": "Simulations/2026/run_decomposition.R",
+    "sha256": "55732eb6b5676bb9a5b2812da288b22743af1a16374e1604546c1be7c4038002"
+  },
+  {
+    "file": "Simulations/2026/run_ee_growing_kernel.R",
+    "sha256": "2eb49991601614cc799dfce4a8c5ae92f4a59d988a19a0b0f81292fd2f5ac696"
+  },
+  {
+    "file": "Simulations/2026/run_ellison_ellison.R",
+    "sha256": "5c0418f6492c4bd4184787c975cd8f87178ca5b20e74634781c992745120aad5"
+  },
+  {
+    "file": "Simulations/2026/run_growing_heteroskedastic.R",
+    "sha256": "cf73ccda7de2fd12e29d79933adea1afbf8b3e932a0c2a5c2edc12727f79a120"
+  },
+  {
+    "file": "Simulations/2026/run_growing_series.R",
+    "sha256": "9f9cb038b0df4be41c0440d90b1cd2e2b5dc19ade756c01efea15c0678af9c53"
+  },
+  {
+    "file": "Simulations/2026/run_hc_sensitivity.R",
+    "sha256": "d01d59f3c4a5c4022046f9b7a324f7ac78d48020e513c42bb1ff1a2c35934a60"
+  },
+  {
+    "file": "Simulations/2026/run_het_kernel_calibrated.R",
+    "sha256": "bf6f50a0587b5326748a53ee0a09e068e1f4d03f9d0619036166cea0573a269e"
+  },
+  {
+    "file": "Simulations/2026/run_kernel_calibrated_n400.R",
+    "sha256": "c920b3cd14e4441722c53b33b3ef3eeb4d42df5f33f7bf922ceac7672599dbbb"
+  },
+  {
+    "file": "Simulations/2026/run_matched_kernel.R",
+    "sha256": "d82ca3c5529e7063d9bd13d8b3b6c851c26db3612326706297e327e80fd9a3b9"
+  },
+  {
+    "file": "Simulations/2026/run_nonnested_series.R",
+    "sha256": "0ee7f4f9c7923f69d1e9246374eefebcafa338ce6d05cfd3837575f3ea2eddca"
+  },
+  {
+    "file": "Simulations/2026/run_simulation.R",
+    "sha256": "2d6dbb0249557155605105398dd47f55cf2b06841f1ba389fdd5eee90bd0e53a"
+  },
+  {
+    "file": "Simulations/2026/run_stage2_final.R",
+    "sha256": "20cc243e3eafc515b1b577145760ac232446c007fb0c66439f631f1784dfd30f"
+  },
+  {
+    "file": "Simulations/2026/summarize_conference_bootstrap.R",
+    "sha256": "2bf179304674b8cce7d2754545ec88c4351446f810c55c99a5015246317399b7"
+  },
+  {
+    "file": "Simulations/2026/verify_hc_sensitivity.R",
+    "sha256": "8dd8c25045bd5773f12db778587b8da702adff4a9affac61e01e8deab40e7dad"
+  }
+]

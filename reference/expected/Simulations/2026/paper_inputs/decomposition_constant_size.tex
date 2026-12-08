@@ -1,0 +1,23 @@
+% Generated from saved RDS results by build_decomposition_paper_inputs.R.
+\begin{table}[H]
+\centering\footnotesize\singlespacing
+\caption{Five-Way Decomposition of Null Rejection Rates, $J=3$: Constant Mean}\label{tbl_supp_decomposition_constant_size}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}clrrrrr@{}}
+\hline
+$n$ & Test & Feasible & Known $F_0$ & Known $\Sigma$ & Oracle & \makecell{Projected\\oracle} \\
+\hline
+\multicolumn{7}{l}{\textbf{Constant mean}} \\
+\hline
+100 & Hong--White & 5.0 & 4.9 & 6.7 & 6.9 & 6.7 \\
+100 & Sun--Li & 6.8 & 6.7 & 7.3 & 7.5 & 7.6 \\
+100 & Kernel & 4.7 & 4.8 & 5.5 & 5.5 & 5.3 \\
+400 & Hong--White & 5.1 & 5.0 & 6.7 & 6.6 & 6.5 \\
+400 & Sun--Li & 5.8 & 5.8 & 5.7 & 5.6 & 5.6 \\
+400 & Kernel & 6.7 & 6.5 & 6.7 & 6.7 & 6.6 \\
+\hline
+\end{tabular*}
+\medskip
+\begin{minipage}{0.98\textwidth}
+\footnotesize\singlespacing \emph{Notes:} Entries are rejection rates in percent at the standard-normal 5\% upper-tail cutoff. Heteroskedastic NLS uses $m_0(x)=1$. All five statistics use the same 1,000 valid samples in each cell, with no exclusions. Known $F_0$ and known $\Sigma$ replace only the indicated input; oracle normalization replaces both. The first four columns retain the fitted-residual quadratic form; the last substitutes the projected true errors while retaining the oracle centering and scaling. Estimated variances use HC1. Smoothing is at the baseline choice. An individual rejection rate near 5\% has Monte Carlo standard error about 0.7 percentage points. No bootstrap is used.
+\end{minipage}
+\end{table}

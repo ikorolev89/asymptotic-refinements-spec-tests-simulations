@@ -1,0 +1,124 @@
+[
+  {
+    "command": [
+      "python3",
+      "Simulations/2026/build_et_growing_paper_inputs.py"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 0.844,
+    "log": "logs/01-build_et_growing_paper_inputs.log"
+  },
+  {
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "Simulations/2026/build_paper_inputs.R"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 0.47,
+    "log": "logs/02-build_paper_inputs.log"
+  },
+  {
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "Simulations/2026/build_conference_paper_inputs.R",
+      "--tables-only"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 0.165,
+    "log": "logs/03-build_conference_paper_inputs.log"
+  },
+  {
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "Simulations/2026/build_decomposition_paper_inputs.R",
+      "--tables-only"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 0.604,
+    "log": "logs/04-build_decomposition_paper_inputs.log"
+  },
+  {
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "Simulations/2026/build_ellison_ellison_paper_inputs.R",
+      "--tables-only"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 0.961,
+    "log": "logs/05-build_ellison_ellison_paper_inputs.log"
+  },
+  {
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "Simulations/2026/make_baseline_fast_output.R"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 1.706,
+    "log": "logs/06-make_baseline_fast_output.log"
+  },
+  {
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "Simulations/2026/make_hc_sensitivity_output.R"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 0.219,
+    "log": "logs/07-make_hc_sensitivity_output.log"
+  },
+  {
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "Simulations/2026/build_conference_paper_inputs.R"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 0.746,
+    "log": "logs/08-build_conference_paper_inputs.log"
+  },
+  {
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "Simulations/2026/build_decomposition_paper_inputs.R"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 1.272,
+    "log": "logs/09-build_decomposition_paper_inputs.log"
+  },
+  {
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "Simulations/2026/build_ellison_ellison_paper_inputs.R"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 1.9,
+    "log": "logs/10-build_ellison_ellison_paper_inputs.log"
+  },
+  {
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "Simulations/2026/build_compact_nls_figures.R"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 1.312,
+    "log": "logs/11-build_compact_nls_figures.log"
+  },
+  {
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "Simulations/2026/analyze_size_adjusted_power.R"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 1.221,
+    "log": "logs/12-analyze_size_adjusted_power.log"
+  }
+]

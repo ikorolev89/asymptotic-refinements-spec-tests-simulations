@@ -1,0 +1,44 @@
+[
+  {
+    "path": "Simulations/2026/results/nonnested_series_larger_k_20261013/n100_rep0001.rds",
+    "stored": "reference/smoke/Simulations/2026/results/nonnested_series_larger_k_20261013/n100_rep0001.rds",
+    "sha256": "a54dd1437ac306a05f965a28742f4f8d7b088d78e82c7380afbb1adcaffd3490",
+    "bytes": 2413
+  },
+  {
+    "path": "Simulations/2026/results/nonnested_series_larger_k_20261013/n100_rep0002.rds",
+    "stored": "reference/smoke/Simulations/2026/results/nonnested_series_larger_k_20261013/n100_rep0002.rds",
+    "sha256": "69dfec2d6aec87d04e028663ba97255eb7832c230ab00cc8e5aca28db9603a7d",
+    "bytes": 2416
+  },
+  {
+    "path": "Simulations/2026/results/controlled_overlap_larger_k_20261013/n100_rep0001.rds",
+    "stored": "reference/smoke/Simulations/2026/results/controlled_overlap_larger_k_20261013/n100_rep0001.rds",
+    "sha256": "c8f27344bdeca2526651196af8f2c4c70e3cc302205fe853f7fe529f8b0c55bc",
+    "bytes": 4872
+  },
+  {
+    "path": "Simulations/2026/results/controlled_overlap_larger_k_20261013/n100_rep0002.rds",
+    "stored": "reference/smoke/Simulations/2026/results/controlled_overlap_larger_k_20261013/n100_rep0002.rds",
+    "sha256": "777a5c6190aebcc51a53564ce457da5ccb2c4f1bce7ce155d3e5ee038d917def",
+    "bytes": 4813
+  },
+  {
+    "path": "Simulations/2026/results/additive_dimension_larger_k_20261013/evaluation_n100_rep0001.rds",
+    "stored": "reference/smoke/Simulations/2026/results/additive_dimension_larger_k_20261013/evaluation_n100_rep0001.rds",
+    "sha256": "3d7714b6c224984ebd47b43f0b546b1c26719125477a4af4fce6f3a4f44814e8",
+    "bytes": 4396
+  },
+  {
+    "path": "Simulations/2026/results/additive_dimension_larger_k_20261013/evaluation_n100_rep0002.rds",
+    "stored": "reference/smoke/Simulations/2026/results/additive_dimension_larger_k_20261013/evaluation_n100_rep0002.rds",
+    "sha256": "093b8d8e025d63b079db604acf9d5d32ba5a872d1cbe4fd3adb92860f67e59e5",
+    "bytes": 4413
+  },
+  {
+    "path": "Simulations/2026/results/additive_dimension_larger_k_20261013/reference_n100_rep0001.rds",
+    "stored": "reference/smoke/Simulations/2026/results/additive_dimension_larger_k_20261013/reference_n100_rep0001.rds",
+    "sha256": "8ea511c41d8a9d1d0bb4f6210a46a4479a59ce6503e6a45c6ab9cf13b8ef8488",
+    "bytes": 2431
+  }
+]

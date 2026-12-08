@@ -1,0 +1,22 @@
+"","J=0","J=1","J=2","J=3"
+"Hong-White, Feasible, conventional",0.037,0.028,0.018,0.01
+"Hong-White, Partly infeasible, conventional",0.042,0.039,0.018,0.012
+"Hong-White, Fully infeasible, conventional",0.062,0.072,0.066,0.059
+"Hong-White, Feasible, corrected",0.054,0.064,0.064,0.059
+"Hong-White, Partly infeasible, corrected",0.061,0.079,0.074,0.072
+"Hong-White, Estimated residuals, true variance, true M",0.061,0.078,0.075,0.073
+"Hong-White, Fully infeasible, corrected",0.061,0.078,0.073,0.071
+"Sun-Li, Feasible, conventional",0.049,0.036,0.022,0.015
+"Sun-Li, Partly infeasible, conventional",0.047,0.032,0.02,0.012
+"Sun-Li, Fully infeasible, conventional",0.058,0.07,0.067,0.062
+"Sun-Li, Feasible, corrected",0.065,0.076,0.078,0.068
+"Sun-Li, Partly infeasible, corrected",0.062,0.074,0.076,0.071
+"Sun-Li, Estimated residuals, true variance, true M",0.062,0.076,0.076,0.071
+"Sun-Li, Fully infeasible, corrected",0.062,0.074,0.074,0.072
+"Kernel, Feasible, conventional",0.046,0.028,0.025,0.016
+"Kernel, Partly infeasible, conventional",0.046,0.027,0.023,0.015
+"Kernel, Fully infeasible, conventional",0.071,0.062,0.066,0.06
+"Kernel, Feasible, corrected",0.073,0.071,0.065,0.066
+"Kernel, Partly infeasible, corrected",0.073,0.066,0.069,0.066
+"Kernel, Estimated residuals, true variance, true M",0.073,0.066,0.069,0.067
+"Kernel, Fully infeasible, corrected",0.073,0.068,0.068,0.067

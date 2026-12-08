@@ -1,0 +1,19 @@
+% Generated from saved RDS results by build_decomposition_paper_inputs.R.
+\begin{table}[H]
+\centering\footnotesize\singlespacing
+\caption{Largest Paired Statistic RMSE Across Tests and Polynomial Orders}\label{tbl_sim_decomposition_rmse}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcrrrr@{}}
+\hline
+Null mean & $n$ & $\hat T_{\mathrm{feas}}-T_{F_0}$ & $T_{\Sigma}-T_{\mathrm{or}}$ & $T_{F_0}-T_{\mathrm{or}}$ & $T_{\mathrm{or}}-T_{\mathrm{proj}}$ \\
+\hline
+Constant mean & 100 & 0.036 & 0.021 & 0.478 & 0.096 \\
+Constant mean & 400 & 0.009 & 0.006 & 0.301 & 0.035 \\
+Nonconstant mean & 100 & 0.066 & 0.039 & 0.448 & 0.149 \\
+Nonconstant mean & 400 & 0.013 & 0.011 & 0.289 & 0.063 \\
+\hline
+\end{tabular*}
+\medskip
+\begin{minipage}{0.98\textwidth}
+\footnotesize\singlespacing \emph{Notes:} Each entry is the largest $\{M^{-1}\sum_{m=1}^{M}(T_{a,m}-T_{b,m})^2\}^{1/2}$ across the three tests and the fitted orders $J=0,1,2,3$ for the constant mean or $J=2,3$ for the nonconstant mean. Differences are computed within the same original sample, with $M=1{,}000$. The first two contrasts replace the estimated derivative matrix at estimated and known variance, respectively. The third replaces the variance estimate at known derivative matrix; the fourth replaces fitted residuals by projected true errors. These are discrepancies in standardized statistic units, not additive shares of a rejection-rate distortion.
+\end{minipage}
+\end{table}

@@ -1,0 +1,56 @@
+[
+  {
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "Simulations/2026/check_nls_solver.R"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 0.933,
+    "log": "logs/01-check_nls_solver.log"
+  },
+  {
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "Simulations/2026/check_ee_growing_kernel.R"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 0.539,
+    "log": "logs/02-check_ee_growing_kernel.log"
+  },
+  {
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "Simulations/2026/check_growing_heteroskedastic.R"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 1.012,
+    "log": "logs/03-check_growing_heteroskedastic.log"
+  },
+  {
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "Simulations/2026/check_conference_bootstrap.R"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 2.255,
+    "log": "logs/04-check_conference_bootstrap.log"
+  },
+  {
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "Simulations/2026/run_conference_bootstrap.R",
+      "profile=smoke",
+      "n_cores=1",
+      "output_name=public_smoke",
+      "machine_label=replication"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 0.63,
+    "log": "logs/05-run_conference_bootstrap.log"
+  }
+]
