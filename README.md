@@ -1,6 +1,6 @@
 # Projection-Based Corrections for Consistent Specification Tests
 
-Simulation code and saved exhibit inputs for Ivan Korolev's manuscript, prepared for submission to *Econometric Theory*. This release accompanies the manuscript and supplement dated December 3, 2026; the repository snapshot was prepared on December 8, 2026.
+Simulation code and saved exhibit inputs for Ivan Korolev's manuscript, prepared for submission to *Econometric Theory*. This release accompanies the manuscript and supplement dated December 8, 2026; the repository snapshot was prepared on December 8, 2026.
 
 ## Quick start
 

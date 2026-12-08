@@ -32,3 +32,5 @@ Some historical NLS distribution, decomposition, and multiplier inputs were prod
 The small chi-squared illustration discussed in the theoretical section is not part of the manuscript-exhibit reconstruction pipeline. The release does not claim to have reproduced every numerical statement in the prose.
 
 Twelve decomposition inputs had only their saved absolute `base_dir` metadata made project-relative, with the remaining R objects checked identical. The public payload was inspected for credentials, personal filesystem paths, and private working documents. Only research code, simulated outputs, and relevant provenance are included.
+
+The final December 8 title-page metadata update left all 52 frozen exhibit files unchanged; their hashes were checked against the latest paper sources.

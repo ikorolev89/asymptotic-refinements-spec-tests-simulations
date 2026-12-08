@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Korolev
     given-names: Ivan
-version: "2026.12.08"
+version: "2026.12.08.1"
 date-released: 2026-12-08
 license: MIT
 repository-code: "https://github.com/ikorolev89/asymptotic-refinements-spec-tests-simulations"

@@ -3,8 +3,9 @@
   "author": "Ivan Korolev",
   "snapshot_date": "2026-12-08",
   "source_sha256": {
-    "ikorolev_spec_test_asymptotics.tex": "621b2f0a7815531c907014aa1b3c79aea86e8ec2ba52088ff68e88fc15dbc524",
-    "ikorolev_spec_test_asymptotics_supplement.tex": "9d5ffd445994064e5b2d7f5cbdb200f8d1661b89da6ea2b5b95e395223a2358d"
+    "ikorolev_spec_test_asymptotics.tex": "d4496ccc8e90b98db3ceb4c7a3029cbeb36304e40668ef2ba2e97b29c299c90c",
+    "ikorolev_spec_test_asymptotics_supplement.tex": "cd6b9eec5e4cd645bc4e4a38464fe16eb6f3cafd87fd6b9d04281ae160fb8490"
   },
-  "paper_commit": "4e514184c20f37d98f16e4b372cb31560519a6fc"
+  "paper_commit": "4ce3d0df0f88d9d15c1a42e360d99a76b074961b",
+  "manuscript_date": "2026-12-08"
 }
